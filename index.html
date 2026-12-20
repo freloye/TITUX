@@ -1,4 +1,4 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="frame-src 'none'; connect-src 'self' blob:; worker-src 'self' blob:"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TITUX • Les douze étapes de Titux · V23</title>
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="frame-src 'none'; connect-src 'self' blob:; worker-src 'self' blob:"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TITUX • Le jeu où l’on change de partenaire · Famille</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#faf6ff;background:radial-gradient(ellipse at 70% 0,#352259,transparent 58%),#100f20;min-height:100vh;font:16px/1.4 system-ui,sans-serif}main,header{width:min(100%,760px);margin:auto;padding:14px}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:8px}header{padding-bottom:0}strong{font:bold italic 30px Arial;letter-spacing:-2px}i,b,.gold{color:#ffdc76}small{color:#80ead6;font-size:12px;font-weight:800;letter-spacing:1.6px}h1,h2,p{margin:6px 0 12px}h1{font-size:clamp(28px,6vw,46px);line-height:1.06;letter-spacing:-1.3px}p,label{color:#d5cfe7}button,textarea,select{font:inherit;color:inherit;background:#302a49;border:1px solid #554b70;border-radius:14px;padding:11px;min-height:45px}button{font-weight:750;cursor:pointer;touch-action:manipulation}button:active{transform:scale(.97)}button:disabled{opacity:.42;cursor:default}button:hover:not(:disabled){border-color:#ffdc76}.cta{background:#ffda69;color:#211733;border:none;box-shadow:0 4px #b67739;width:100%;margin:12px 0;font-size:18px}.box,dialog{background:#211e36;border:1px solid #433a5d;padding:16px;border-radius:22px;margin:12px 0;box-shadow:0 10px 24px #09071835}dialog{margin:auto;color:white;width:min(94%,570px);max-height:88dvh}dialog::backdrop{background:#060316be}dialog nav{position:sticky;top:-16px;background:#211e36;padding:8px 0}textarea{width:100%;resize:vertical;margin:7px 0;background:#141229}.bubble{position:relative;background:#baf3df;color:#163835;padding:12px 15px;border-radius:15px;margin:18px 0 10px;font-size:15px}.bubble:before{content:'';position:absolute;top:-9px;left:28px;border:10px solid transparent;border-top:0;border-bottom:10px solid #baf3df}.hero{text-align:center;padding:12px 0}.hand{display:flex;justify-content:center;gap:4px;padding:18px 0 24px}.card{width:clamp(62px,17vw,104px);aspect-ratio:.76;background:linear-gradient(145deg,#76c8ff,#438afa);color:#091d40;border:2px solid #ffffff85;border-radius:13px;font-size:clamp(26px,8vw,48px);font-weight:950;display:flex;align-items:center;justify-content:center;flex-direction:column;box-shadow:0 5px #254ba1,0 11px 18px #09072066;line-height:1.15}.card span{font-size:11px;letter-spacing:.4px}.red{background:linear-gradient(145deg,#ff9a94,#ff5575);box-shadow:0 5px #ae3257;color:#500e30}.wild{background:linear-gradient(145deg,#ffe9a8,#ffbd53);box-shadow:0 5px #af6b24;color:#452341}.hero .card:first-child{transform:rotate(-13deg) translateY(10px)}.hero .card:last-child{transform:rotate(13deg) translateY(10px)}.hero .card:nth-child(2){z-index:1}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid button{overflow-wrap:anywhere;line-height:1.25}.grid button span{display:block;font-size:13px;margin-top:3px;color:#a6e8df}.grid .done{background:#15413e;border-color:#427f73}.bad,.grid .bad{background:#55253d;border-color:#fc7897}.score{display:grid;grid-template-columns:1fr auto 50px 48px;gap:6px;border-bottom:1px solid #403853;padding:10px 0;align-items:center;overflow-wrap:anywhere}.score em{font-size:12px;color:#c7bddb}.score b,.score strong{text-align:right;font-size:21px;letter-spacing:0}.pos{color:#83f5cf}.neg{color:#ff879d}.out{opacity:.66}.muted{font-size:13px;color:#bbb3d1}.center{text-align:center}.clock{font:bold 30px monospace}progress{width:100%;height:8px;accent-color:#73e9cc}.mini{font-size:13px;padding:8px}.tools{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.tools button{flex:auto;font-size:14px;padding:7px}.spin{animation:roll .13s infinite}.pop{animation:pop .4s ease-out}.flip{transform:rotate(180deg)}#deal{transition:transform .35s}.badge{background:#47326f;border-radius:20px;padding:6px 12px;font-weight:700}#deal h2{margin:10px 0 0}.warning{color:#ff9daf}details{margin:14px 0}summary{cursor:pointer;color:#ffdc76}input{accent-color:#ffcf66}select{max-width:48%}
 @keyframes roll{from{transform:translateY(-13px);opacity:.2}to{transform:translateY(12px)}}@keyframes pop{from{opacity:0;transform:translateY(10px)}}@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:390px){main{padding:10px}.box{padding:12px}.score{font-size:14px}.card span{font-size:10px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -7,26 +7,26 @@ header{flex-wrap:wrap}#mic{width:100%;display:flex;gap:8px}#mic button{flex:1;mi
 .hand{gap:clamp(6px,2vw,16px);padding:12px 0 16px}.sign{width:min(var(--w),20vw);flex:none;text-align:center;filter:drop-shadow(0 4px 1px #04102f66)}.sign svg{width:100%;display:block;overflow:visible}.tag{background:white;color:#101627;font-weight:900;font-size:clamp(10px,2vw,13px);border-radius:5px;margin-top:6px;padding:2px 0}
 #lane{position:relative;overflow:hidden;height:108px;margin-top:8px;background:linear-gradient(transparent 84%,#091634 84%);border-radius:12px}#lane:after{content:'';position:absolute;bottom:5px;left:0;right:0;height:2px;background:repeating-linear-gradient(90deg,#acccff77 0 24px,transparent 24px 54px)}#deuche{position:absolute;width:175px;bottom:9px;left:0;transform:translateX(-190px)}#coach{transform-origin:160px 120px}
 .chapters{display:flex;gap:5px;margin:6px 0 16px}.chapters button{flex:1;padding:3px}.sample{border-radius:16px;padding:14px;margin:10px 0}.sample p{margin:6px 0}li{margin-bottom:10px}ol{padding-left:22px}dialog nav{z-index:2}dialog h2{font-size:21px}h1,h2,.score,.mimeRow{overflow-wrap:anywhere}#theme{font-size:clamp(20px,4vw,30px)}.mimeRow>div:first-child{max-width:65%}.mimeRow>div:last-child{min-width:100px}#deal{padding:5px 0}.cue{overflow:auto}
-@media(min-width:850px) and (orientation:landscape){main.gameBoard,header{width:min(100%,1080px)}main.gameBoard{display:grid;grid-template-columns:42% 1fr;gap:10px 24px}main.gameBoard>:is(.row,small){grid-column:1/-1}#deal{align-self:start;position:sticky;top:24px}#deal .sign{width:min(8vw,95px)}#play .grid:not(.verdict){grid-template-columns:1fr 1fr}#mic{width:36%}}
+@media(min-width:850px) and (orientation:landscape){main:has(#deal),header{width:min(100%,1080px)}main:has(#deal){display:grid;grid-template-columns:42% 1fr;gap:10px 24px}main:has(#deal)>:is(.row,small){grid-column:1/-1}#deal{align-self:start;position:sticky;top:24px}#deal .sign{width:min(8vw,95px)}#play .grid:not(.verdict){grid-template-columns:1fr 1fr}#mic{width:36%}}
 @media(max-height:700px){.splash{padding:0}.splash .sign{width:54px}.brand{font-size:65px}.splash p{margin:3px}.splash h2{font-size:18px;margin:5px}.splash .hand{padding-top:0}}
 #deuche .spin{animation:none}
 #hand .pop,#practiceHand .pop{animation:none}
 .practiceBoard #practiceHand .sign{width:min(102px,36vw)}.practiceBoard #practiceTheme{min-height:44px}.practiceBoard #practiceWait{padding:10px;color:#d7e5ff}#lane[role=button]{cursor:pointer}#lane[role=button]:focus-visible{outline:2px solid #ffda50;outline-offset:3px}
-body.welcomePage #mic{display:none}
+body:has(.splash) #mic{display:none}
 .road{margin:14px auto;display:flex;align-items:center;justify-content:center;gap:12px;width:fit-content;max-width:100%;border-radius:7px;line-height:1.13;font:bold 23px/1.15 Arial,sans-serif;padding:10px 16px;box-shadow:0 4px #07153555;text-align:center;text-wrap:balance;overflow-wrap:anywhere}
 .road svg{width:37px;flex-shrink:0}.river{color:#14539c;background:white;border:3px solid #14539c;outline:2px solid white;font-style:italic}.town{background:white;color:#101723;border:5px solid #db2535;outline:2px solid white;text-transform:uppercase;font-size:20px}.motor{border:3px solid white;background:#064aae;color:white;font-size:20px}.motor span:last-child{font-size:32px}
 .sheet{max-width:740px;margin:auto}.sheet .brand{font-size:46px}.sheet h2{border-top:1px solid #ffffff44;padding-top:12px;margin:20px 0 10px}.spec{display:grid;grid-template-columns:30% 70%;align-items:center}.spec .road{margin:9px auto}.samples{display:flex;gap:16px;justify-content:space-evenly;flex-wrap:wrap}.sheet p{font-size:14px;margin-top:12px}
 .splash .links{display:flex;gap:8px;justify-content:center;width:85%;margin:8px auto}.splash .links button{font-size:14px;padding:8px}.splash h2{margin-bottom:4px}.splash p{margin:6px}.splash .cta{margin:6px 0 12px}
 .flow{display:grid;gap:6px}.flow>div{background:#0b1c42;border-radius:12px;padding:10px;animation:pop .5s backwards}.teach .sign{animation:land .5s backwards}.teach .sign:nth-child(2),.flow>div:nth-child(2){animation-delay:.6s}.teach .sign:nth-child(3),.flow>div:nth-child(3){animation-delay:1.2s}.teach .sign:nth-child(4),.flow>div:nth-child(4){animation-delay:1.8s}.drop .sign:nth-child(3){animation:land .5s 1.2s backwards,away .6s 2s forwards}
 @keyframes land{from{transform:translateY(-28px) rotate(-17deg);opacity:0}70%{transform:translateY(4px) rotate(4deg)}}@keyframes away{to{transform:translateY(-32px) rotate(24deg) scale(.5);opacity:.18}}
-body.galleryPage #mic,body.practicePage #mic{display:none}.choice{display:block;padding:10px 0;border-bottom:1px solid #ffffff22}.choice input{width:19px;height:19px;vertical-align:middle}#cutoff,#limits{padding:10px 0;color:#ffda50}
+body:has(.sheet) #mic,body:has(#example) #mic{display:none}.choice{display:block;padding:10px 0;border-bottom:1px solid #ffffff22}.choice input{width:19px;height:19px;vertical-align:middle}#cutoff,#limits{padding:10px 0;color:#ffda50}
 @media(max-width:550px){.spec{display:block;text-align:center;margin:20px auto}.road{font-size:18px}.sheet .brand{font-size:35px}.sheet nav small{text-align:right}.samples{gap:9px}.samples .sign{width:24vw}.sheet h2{font-size:21px}}
 @page{size:A4;margin:0}
 @media print{body{background:#102451!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}header,main>nav,main>.cta{display:none}main{width:100%;padding:28px 42px}.sheet h2{margin:12px 0 6px;font-size:21px}.sheet .brand{margin:0}.sheet .sign{width:83px}.sheet .road{margin:9px auto}.sheet .sample .sign{width:65px}.sheet .hand{padding:6px}.sheet .sample{padding:8px}}
 @media print{body{min-height:0}main{padding:24px 40px}.sheet h2{padding-top:8px;margin:9px 0 5px}.sheet .tag{font-size:11px}.sheet .sample .tag{font-size:9px}.sheet p{margin:8px 0}.sheet .sample{margin-bottom:0}.sheet .sign{width:80px}}
 @media(prefers-reduced-motion:reduce){.drop .sign:nth-child(3){opacity:.25}}
  .pair,.four,.folio{display:flex;justify-content:space-between;align-items:center;gap:4px}.pair span:not(:nth-child(2)){flex:1;font-size:14px}.four span{flex:1;padding:4px 0;background:#492540;color:#ffbdc7;font-weight:bold;border-radius:8px}.four .plus{background:#15413e;color:#89f6d5}.tally p{font-size:15px;margin:6px 0}.option{font-size:14px;border-top:1px solid #ffffff50;padding-top:8px}.splash .teamline{color:#ffda50;font-size:clamp(15px,3vw,19px);font-style:italic;font-weight:bold;text-wrap:balance}.book{line-height:1.55}.book h3{margin:18px 0 4px;color:#ffda50;font-size:18px}.book aside{background:#0b1c42;padding:12px;border-left:4px solid #ffda50;border-radius:8px}.folio{font-size:11px;font-weight:bold;letter-spacing:1px;margin:18px 0 10px;color:#b1ccff}
-.flyChoice{border:0;border-bottom:1px solid #ffffff22;padding:5px 0;margin:12px 0 0;min-width:0}.flyChoice legend{font-weight:bold;color:#ffda50;padding:0}.flyChoice div{display:flex;gap:6px;flex-wrap:wrap}.flyChoice label{flex:1;min-width:110px;text-align:center;padding:11px 1px;border-radius:10px;border:1px solid #6c80a7;font-size:14px;cursor:pointer}.flyChoice input{margin:0 2px 0 0}.flyChoice label.selected{background:#ffda50;color:#101831;font-weight:bold}.flyChoice input:checked{accent-color:#142954}.flyChoice p{margin:7px 0;font-size:14px}body.clean{overflow:hidden}
+.flyChoice{border:0;border-bottom:1px solid #ffffff22;padding:5px 0;margin:12px 0 0;min-width:0}.flyChoice legend{font-weight:bold;color:#ffda50;padding:0}.flyChoice div{display:flex;gap:6px;flex-wrap:wrap}.flyChoice label{flex:1;min-width:110px;text-align:center;padding:11px 1px;border-radius:10px;border:1px solid #6c80a7;font-size:14px;cursor:pointer}.flyChoice input{margin:0 2px 0 0}.flyChoice label:has(input:checked){background:#ffda50;color:#101831;font-weight:bold}.flyChoice input:checked{accent-color:#142954}.flyChoice p{margin:7px 0;font-size:14px}body.clean{overflow:hidden}
 body.clean header,body.clean main>:is(.row,small),body.clean #difficulty{display:none!important}
 body.clean #app{position:fixed;inset:0;width:100%;height:100%;padding:2vmin;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2vmin;touch-action:manipulation;cursor:pointer;user-select:none;outline:none}
 .clean #deal{position:static;width:100%;align-self:center;display:flex;flex-direction:column;align-items:center;gap:5vmin;padding:0}
@@ -48,7 +48,7 @@ body.clean #app{position:fixed;inset:0;width:100%;height:100%;padding:2vmin;disp
 body.scoring #app{display:block;width:min(100%,760px);padding-top:8px}
 body.scoring header{width:min(100%,760px)}
 .scoring #deal{position:static;display:flex;justify-content:center;gap:10px;align-items:center;flex-wrap:wrap}
-.scoring #difficulty,.scoring main>small.roundDetail{display:none!important}
+.scoring #difficulty,.scoring main>small:has(#reserve){display:none!important}
 .scoring #theme,.scoring .road{margin:0;font-size:16px}
 .scoring #hand{padding:4px;gap:8px}
 .scoring #hand .sign{width:44px}
@@ -64,14 +64,48 @@ body.scoring header{width:min(100%,760px)}
 #play .help{margin:6px 0;font-size:14px;color:#d4e4ff}
 @media(max-height:460px){.clean #hand .sign{width:min(calc(87vw / var(--n,4)),34vh)}.clean #deal{gap:3vh}.clean #theme .motor{font-size:min(4vw,6vh)}}
 @media(max-aspect-ratio:4/5){
-.clean #hand.multiCards{flex-wrap:wrap;width:94vw;gap:3vmin 5vmin}
-.clean #hand.multiCards .sign{width:min(40vw,25dvh)}
+.clean #hand:has(>:nth-child(3)){flex-wrap:wrap;width:94vw;gap:3vmin 5vmin}
+.clean #hand:has(>:nth-child(3)) .sign{width:min(40vw,25dvh)}
 .clean #hand .tag{font-size:min(3.6vw,2dvh)}
 .clean #theme .motor{font-size:6.4vw}
 .clean #deal{gap:4vmin}
 }
 .clips{grid-template-columns:repeat(2,minmax(0,1fr))}.clips button{font-size:15px;min-height:51px;text-align:left}.clips button:last-child{grid-column:1/-1;color:#ffdc76;text-align:center}header>div:first-of-type{display:flex;gap:4px}header .mini{padding:7px}#slider{touch-action:pan-y}@media(max-width:375px){header strong{font-size:23px}header .mini{padding:5px;font-size:12px}}.aperture{width:100%;aspect-ratio:1;overflow:hidden;contain:paint}.tape{width:100%;height:100%;will-change:transform}.tape svg{width:100%;height:100%;display:block}
-#demo26:not(:empty){display:flex;justify-content:center;gap:2%;margin:16px 0;padding:12px 4px;background:#0b1c42;border-radius:12px}#demo26 .sign{width:22%}#demo26 .tag{font-size:clamp(9px,2.4vw,12px)}</style>
+#demo26:not(:empty){display:flex;justify-content:center;gap:2%;margin:16px 0;padding:12px 4px;background:#0b1c42;border-radius:12px}#demo26 .sign{width:22%}#demo26 .tag{font-size:clamp(9px,2.4vw,12px)}.luck{--accent:#ff899d;max-width:530px;margin:2vh auto;background:linear-gradient(160deg,#362753,#12142c);border:1px solid #ffdb5870}
+.luckPlus{--accent:#7ef5c4}
+.luck h1{margin:.25em 0;color:#ffdb58;font-size:clamp(23px,6vw,36px)}
+.luck small,.luck strong{color:var(--accent);font-weight:900}
+#luckCount{font-weight:bold;letter-spacing:1px}
+.luckWindow{width:min(100%,34vh,300px);aspect-ratio:1;margin:20px auto 10px;position:relative;border-radius:50%;border:5px solid #ffda50;box-shadow:0 0 0 4px #101934,0 8px 18px #0007}
+.luckWindow:after{content:'';position:absolute;top:-16px;left:50%;transform:translateX(-50%);border-top:30px solid #ffda50;border-inline:13px solid transparent;filter:drop-shadow(0 3px 2px #12142b)}
+#luckTape{position:absolute;inset:0;border-radius:50%;overflow:hidden}
+#luckTape span{position:absolute;top:50%;left:50%;width:35%;text-align:center;line-height:1;font-weight:850;font-size:clamp(11px,1.9vh,16px);text-shadow:0 1px 3px #000}
+.luckWindow:before{content:'X';position:absolute;inset:37%;background:#10214b;border:3px solid #ffda50;color:#ffda50;border-radius:50%;display:grid;place-items:center;font:italic 1000 28px Arial;z-index:1}
+.luckLine,.luckFaces{display:flex;align-items:center;gap:8px}
+.luckFaces{flex:none;gap:0}
+.luckFaces .disk22+.disk22{margin-left:-11px}
+.luck b{overflow-wrap:anywhere;line-height:1.15}
+.luckLine{padding:7px 4px;border-bottom:1px solid #ffffff24;text-align:left}
+.luckLine strong{margin-left:auto;white-space:nowrap}
+#luckActions{margin-top:12px}
+
+.splash .teamline{font-size:clamp(14px,4.2vw,20px);line-height:1.55}
+.partnerFlip{position:relative;display:inline-block;margin-inline:.6em;vertical-align:baseline}
+#pivotE{display:inline-block}
+.flyTag{display:inline-block;border-radius:20px;padding:5px 10px;background:#ffdb58;color:#102047;font-size:14px;font-weight:850;white-space:nowrap}
+.roundInfo{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.roundInfo .flyTag{margin-left:auto}
+@media (prefers-reduced-motion:no-preference){
+ .partnerFlip{animation:partnerTurn 5s ease-in-out infinite}
+ .flyTag{animation:flyPulse 1.6s ease-in-out infinite}
+}
+@keyframes flyPulse{50%{background:#ffad52;box-shadow:0 0 12px #ffca57aa;opacity:.76}}
+@keyframes partnerTurn{
+ 0%,38%,100%{transform:rotate(0deg)}
+ 44%,94%{transform:rotate(90deg) scale(.5)}
+ 50%,88%{transform:rotate(180deg)}
+}
+</style>
 <header><strong>TITU<i>X</i></strong><div><button class="mini" id="sound" onclick="toggle()">Son activé</button> <button class="mini" onclick="sounds()">♫ Sons</button> <button class="mini" onclick="rules()">? Règles</button></div><div id="mic"></div></header>
 <style>.demo22{margin:9px auto;color:#ffdf72;border-color:#ffc84880}
 #studio{width:min(97vw,1150px);height:96dvh;padding:8px;overflow:hidden}
@@ -103,7 +137,7 @@ body.scoring header{width:min(100%,760px)}
 #studio>nav{position:sticky;top:-8px;z-index:5}
 #lane{height:83px;margin:3px auto 8px;max-width:620px;background:linear-gradient(transparent 78%,#081832 78%);box-shadow:inset 0 -2px #5683bc44}
 #lane #deuche{width:148px;bottom:10px;transform:translateX(0)}
-.replayCar{position:absolute;top:6px;right:4px;color:#ffdb58;font-size:13px;font-weight:800;border:1px solid #ffdb5877;padding:5px 8px;border-radius:22px}
+.replayCar{position:absolute;z-index:2;background:#14112c;top:6px;right:4px;color:#ffdb58;font-size:13px;font-weight:800;border:1px solid #ffdb5877;padding:5px 8px;border-radius:22px}
 .practiceBoard #practiceHand .sign{flex:none;width:min(125px,calc((100% - 24px) / var(--n)))}
 #practiceHand{gap:7px;flex-wrap:nowrap}
 #practiceHand .tag{font-size:clamp(8px,2.4vw,12px);overflow-wrap:anywhere}
@@ -119,10 +153,9 @@ body.scoring header{width:min(100%,760px)}
 #micAction button,#micShortcut,#voiceTest,#testLevel{width:100%;margin:7px 0}#testLevel{height:13px;accent-color:#69f1ce}
 #micTech,#micPerm{overflow-wrap:anywhere;font-size:14px;color:#c7e4ff}
 #micShortcut{color:#9df2dc}#testNote:empty{display:none}
-.audiencePicker{display:flex;align-items:center;justify-content:center;gap:12px;margin:10px auto;font-weight:700;color:#d7e5ff}.audiencePicker select{max-width:60%;padding:8px}.audioPanel audio{width:100%}.audioPanel select{width:100%;max-width:none}.audioPanel .steps{font-size:14px}.carPass23{position:fixed;bottom:2vh;left:2vw;right:2vw;pointer-events:none;z-index:2;opacity:.95}.carPass23 #lane{max-width:none}.carPass23 .replayCar{display:none}
 </style><dialog id="studio"></dialog><main id="app"></main><dialog id="modal"></dialog>
 <script>
-const $=id=>document.getElementById(id),app=$('app'),modal=$('modal'),pick=a=>a[Math.floor(Math.random()*a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const $=id=>document.getElementById(id),app=$('app'),modal=$('modal'),pick=a=>a[Math.floor(Math.random()*a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 const escapeText=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 let raw='',P=[],pot=0,mult=1,round=0,mode='',stage='',cards=[],theme='',moves=[],bad=false,deadline=0,left=0,timer,spin,sound=true,ctx,rotate=false,recap=[],last='',cap=10,duration=60,fast=false,guided=true,champ=-1
 // Son 2CV fourni par F. LOYE : freesound_community-car-citroen-2cv-95708.mp3 (extrait de 4,6 s, mono PCM 24 kHz).
@@ -161,10 +194,10 @@ function toggle(){
  else if(!volume)volume=.72
  unlock();gain(volume);labelSound()
  if($('slider'))$('slider').value=volume
- if(sound)fx('go')
+ if(sound&&stage==='welcome')crossing(true);else if(sound)fx('go')
 }
 function fx(key,rate=1,level=1,delay=0){
- if(!sound||!volume||document.hidden||(modal.open&&$('voice'))||stream&&['live','counting'].includes(stage)||!unlock())return
+ if(!sound||!volume||document.hidden||(modal.open&&$('voice'))||stream&&stage==='live'&&!['count','go'].includes(key)||!unlock())return
  if(!decoded[key]){
   const raw=atob(bank[key]),buf=ctx.createBuffer(1,raw.length/2,24000),data=buf.getChannelData(0)
   for(let i=0;i<data.length;i++)data[i]=((raw.charCodeAt(2*i)|raw.charCodeAt(2*i+1)<<8)<<16>>16)/32768
@@ -177,7 +210,7 @@ function fx(key,rate=1,level=1,delay=0){
  source.start(ctx.currentTime+delay)
  return source
 }
-const ticks26=[0, 64, 128, 192, 256, 320, 384, 448, 512, 576, 651, 736, 836, 956, 1101, 1281, 1501, 1776, 2121, 2541, 3036, 3601, 4241]
+const ticks26=[0, 64, 128, 192, 256, 320, 384, 448, 512, 576, 651, 736, 836, 956, 1101, 1281, 1501, 1776, 2121, 2541, 3036, 3601, 4241,4956]
 function finalCard([c,v]){
  return c==='wild'?syll(v[0]):sign((c==='red'?'-':'')+v,95,true)
 }
@@ -263,7 +296,7 @@ document.addEventListener('pointerdown',()=>{if(sound)unlock()},{once:true})
 document.addEventListener('visibilitychange',()=>{if(document.hidden)quiet()})
 modal.addEventListener('close',()=>{if(!modal.open&&$('slider'))quiet()})
 const tip=t=>guided?'<div class="bubble">'+t+'</div>':'',btn=(t,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+t+'</button>',go=(t,fn)=>btn(t,fn,'cta'),active=()=>P.filter(p=>!p.out),waiting=()=>seats().filter(p=>!moves.some(m=>m.id===p.id)),nameOf=i=>seats().find(p=>p.id===i)?.name||P[i].name
-function show(s){screenMode();if(stage!=='welcome')stopCar();app.innerHTML=s;app.classList.toggle('gameBoard',!!$('deal'));document.body.classList.toggle('welcomePage',stage==='welcome');document.body.classList.toggle('galleryPage',stage==='gallery');document.body.classList.toggle('practicePage',stage==='practice');window.scrollTo(0,0)}
+function show(s){screenMode();if(stage!=='welcome')stopCar();app.innerHTML=s;window.scrollTo(0,0)}
 function popup(title,body){if(stage==='live')pause();modal.innerHTML='<nav><h2>'+title+'</h2>'+btn('Fermer','modal.close()','mini')+'</nav>'+body;modal.showModal();modal.scrollTop=0}
 const paths={
 R:'M28 80V20H52C66 20 73 27 73 38C73 47 68 53 60 55L76 80H63L48 57H39V80ZM39 30V47H52C59 47 62 44 62 38C62 33 59 30 52 30Z',
@@ -318,11 +351,29 @@ const vehicle=`<div id="lane" role="button" tabindex="0" aria-label="Faire passe
 <path d="M30 114Q60 107 99 114L99 120H30Z" stroke-width="3" fill="#ffbc20"/>
 </svg></div>`
 let motion=!matchMedia('(prefers-reduced-motion: reduce)').matches, frame, drive, carEffect
+let carRun=0,hornEffect
+function horn(){
+ if(!decoded.horn){
+  const sr=24000,b=ctx.createBuffer(1,Math.floor(sr*.68),sr),a=b.getChannelData(0)
+  for(const [start,len,f] of [[0,.155,405],[.237,.345,395]]){
+   let phase=0
+   for(let i=0;i<sr*(len+.08);i++){
+    const t=i/sr,env=(1-Math.exp(-t*180))*Math.exp(-Math.max(0,t-len)*67)
+    phase+=2*Math.PI*f*(1-.055*Math.exp(-t*90)-.018*t+.002*Math.sin(38*t))/sr
+    a[Math.round(start*sr)+i]=env*(.35*Math.sin(phase)+.23*Math.sin(2*phase)+.17*Math.sin(3*phase)+.09*Math.sin(4*phase)+.065*Math.sin(5*phase))
+   }
+  }
+  decoded.horn=b
+ }
+ return fx('horn',1,.67,1.52)
+}
 function stopCar(){
+ carRun++
+ if(hornEffect){try{hornEffect.stop()}catch{}hornEffect=null}
  cancelAnimationFrame(frame);clearTimeout(drive)
  if(carEffect){try{const t=ctx.currentTime;carEffect.fader.setTargetAtTime(0,t,.015);carEffect.stop(t+.075)}catch{}carEffect=null}
 }
-function crossing(manual=false){
+async function crossing(manual=false){
  stopCar()
  const car=document.querySelector('#deuche')
  if(!car)return
@@ -332,42 +383,56 @@ function crossing(manual=false){
  body.style.transform='translateY('+(3.2*Math.sin(t*13)+1.2*Math.sin(t*24))+'px) rotate('+(1.35*Math.sin(t*13+.6))+'deg)'
  wheels.forEach(w=>w.setAttribute('transform','rotate('+(x*180/Math.PI/(26*175/320))+')'))
  }
- // Autoplay must never queue the car sound before the browser has unlocked audio.
- if(!modal.open&&!document.hidden&&(manual||ctx?.state==='running'))carEffect=fx('car',1,.9)
- if(!manual&&!motion){draw((car.parentElement.clientWidth-175)/2,0);body.style.transform='none';return}
+ const id=carRun,button=car.parentElement.querySelector('.replayCar')
+ const parked=()=>{draw(4,0);body.style.transform='none';button.textContent='↻ 2CV'}
+ if(!manual&&!motion){parked();return}
+ const playCar=()=>{
+  if(id!==carRun||!car.isConnected||modal.open||document.hidden||ctx?.state!=='running')return
+  carEffect=fx('car',1,.86)
+  if(carEffect)hornEffect=horn()
+ }
+ if(sound&&volume&&unlock()){
+  if(ctx.state==='running')playCar()
+  else{
+   const started=performance.now()
+   ctx.resume().then(()=>{if(performance.now()-started<180)playCar()}).catch(()=>{})
+  }
+ }
+ button.textContent='↻ 2CV'
  let start
  function tick(now){
  start??=now
  let t=(now-start)/1000,p=Math.min(t/4.6,1)
  const width=car.parentElement.clientWidth
- const distance=Math.max(151,width-72)
+ const distance=Math.max(151,width-10)
  draw(-155+distance*(1-Math.pow(1-p,1.65)),t*(1-.45*p))
  if(p<1)frame=requestAnimationFrame(tick)
  }
  frame=requestAnimationFrame(tick)
 }
 const lesson=[
-['Le but du jeu',`<p>Posez un seul écran au centre de la table. De 4 à 12 joueurs commencent avec <b>10 points chacun</b>. Sans élimination, visez le meilleur score. Avec élimination, restez parmi les deux derniers.</p>
-<div class="sample"><b>Être le premier, mais surtout ne pas être le dernier !</b><p>Le premier mot accepté rapporte des points. Les autres continuent à chercher pour éviter la dernière place.</p></div>
+['Le but du jeu',`<p>Posez un seul écran au centre de la table. De 2 à 12 joueurs commencent avec <b>10 points chacun</b>. Sans élimination, visez le meilleur score. Avec élimination, restez parmi les deux derniers.</p>
+<div class="sample"><b>Soyez premier… mais surtout pas dernier !</b><p>Le premier mot accepté rapporte des points. Les autres continuent à chercher pour éviter la dernière place.</p></div>
 <p>Une personne touche les prénoms sur l’écran. Elle joue aussi. Vous décidez ensemble si les mots sont valables.</p><p>Pour découvrir le jeu, cochez « Chacun pour soi » à l’inscription.</p>`],
 ['À vous de trouver !',`<div class="sample center"><small>THÈME</small><h2>Un animal</h2><div class="hand">${sign('A',78,true)+sign('-R',78,true)+syll(2)}</div></div>
 <p>Il faut un <b>A</b> quelque part, aucun <b>R</b> et au moins <b>2 syllabes</b> à l’oral. Touchez votre réponse.</p>
 <div class="tools">${['Chat','Canard','Lapin'].map((x,i)=>btn(x,'tryWord('+i+')')).join('')}</div><div id="answer" aria-live="polite"></div><p>Les accents ne changent rien. É compte comme E. Un mot déjà accepté est interdit jusqu’à la fin de la partie, même en finale. À vous de vous en souvenir !</p>`],
 ['Une manche en solo',`<p>Le chrono démarre dès que les cartes s’arrêtent. Vous avez <b>60 secondes</b>. Dites votre mot directement.</p>
 <ol><li>Léa crie « Lapin ! ». Laissez les autres répondre sans toucher l’écran.</li><li>Tom et Lou trouvent dans n’importe quel ordre.</li><li>Quand Noé reste seul à chercher, touchez l’écran. Cochez « Premier » pour Léa et « Dernier » pour Noé. Confirmez le bilan.</li></ol>
-<div class="sample">Avec trois cartes et une mouche vide, Léa passe à <b>13</b>, Tom et Lou restent à <b>10</b>, Noé descend à <b>8</b>.</div>
+<div class="sample">Avec trois cartes et une mouche vide, Léa passe à <b>13</b>, Tom et Lou restent à <b>10</b>, Noé descend à <b>7</b>.</div>
 <p>Si le premier mot est faux, cochez « Premier » et « Refusé » sur la même ligne. Personne ne prend sa place.</p>`],
 ['Duo ou mime',`<div class="hand">${sign('DUO',74)+sign('MIME',74)}</div><p>Les équipes changent à chaque manche. Chacun garde son score. Choisissez librement qui fait deviner.</p>
 <p><b>Duo oral</b> · Donnez un indice sans dire le mot. Pour « lapin », essayez « longues oreilles ».</p>
 <p><b>Mime</b> · Réfléchissez 5 secondes en silence. Au signal, mimez les oreilles avec les mains. Ni bruit, ni parole, ni lettre tracée.</p>
 <p>En mime, le partenaire qui pense avoir compris annonce <b>« J’ai ! »</b> et touche l’écran puis « J’ai ! ». Au signal <b>« Maintenant ! »</b>, les deux disent le mot ensemble. Les deux mots doivent être identiques et respecter le tirage.</p>
-<p>Le chrono repart automatiquement. En duo oral, annoncez les réponses directement. Indiquez les résultats à la fin. Le gain ou la perte s’applique à chaque membre. À effectif impair, un joueur répond seul en duo oral. En mime aussi, un mercenaire répond seul à l’oral.</p>`],
-['Les points et la mouche',`<div class="sample"><b>Points de base par joueur</b><p>Premier accepté · +1 par carte restante<br>À l’abri · 0<br>Mot refusé · −1 par carte restante<br>Dernier · −2<br>Sans réponse au chrono · −1 pour la mouche</p></div>
-<p>Si personne n’a trouvé à temps et qu’il reste plusieurs cartes, une disparaît. Vous gagnez 30 secondes et la prochaine mouche reçoit 1 point. On recommence si nécessaire.</p>
-<p>À la fin du temps, en solo, sélectionnez toutes les personnes encore sans réponse. Vérifiez avant de confirmer. La pénalité de temps remplace celle du dernier.</p>
-<p><b>La mouche 🪰</b> est une cagnotte. Le premier gagnant reçoit celle du début de manche. Pour un duo et 5 points, chacun reçoit 2 et 1 reste en jeu. Si le premier est refusé, la cagnotte reste en jeu.</p>`],
+<p>En duo ou en mime, le mercenaire répond seul et reçoit ou perd la totalité de sa part. En MIME, vous avez 30 secondes après les 5 bips. En « 1 contre tous », le solitaire dispose de 5 secondes de priorité puis tous peuvent répondre. La mise du solitaire vaut deux fois le nombre de cartes restantes, avant multiplicateur et mouche. Ses adversaires se partagent la mise en sens inverse.</p>`],
+['Les points et la mouche',`<p>Chaque carte restante vaut un point. Le premier reçoit ce que les perdants versent. À plusieurs perdants (refus compris), partagez la mise. Les autres marquent zéro. Sans premier accepté, aucun transfert. En duo ou en mime, chaque partenaire reçoit ou perd la moitié de la part de son équipe. Pour 4 points, chacun gagne ou perd 2 points. Pour 3 points, chacun gagne ou perd 1,5 point. Le mercenaire prend la part entière.</p>
+<p>Sans mouche, la roue de l’injustice désigne un adversaire différent par point restant. Bonus si le groupe gagne, malus s’il perd. Un point attribué à un duo vaut 0,5 point par partenaire et un point pour un mercenaire. Les joueurs moins souvent tirés dans le même sens ont priorité à chances égales dans leur catégorie. Avec mouche, le reste, les cartes retirées et les mises sans gagnant augmentent la prochaine mise, financée par les perdants. En défi, ajoutez la mouche une fois après le doublement. Seule la part distribuée est débitée ou créditée au solitaire.</p>`],
+
+
+
 ['Qui gagne ?',`<p>Par défaut, tous les joueurs restent en jeu pendant la durée choisie. Le plus haut score gagne, à égalité si nécessaire. Avec élimination, on sort au seuil choisi ou en dessous. Chaque sortie double les prochains gains et pénalités. La mouche déjà constituée conserve sa valeur. En cas de sorties simultanées, le jeu conserve au moins deux finalistes.</p>
-<p><b>À trois</b>, jouez en solo. Les deux premiers mots acceptés qualifient leurs auteurs. Le premier récupère la mouche.</p><p><b>À deux</b>, videz d’abord la mouche par une prolongation si nécessaire. Partagez ensuite la victoire ou jouez un duel. Le premier mot validé gagne.</p>
+<p><b>À trois</b>, jouez en solo. Les deux premiers mots acceptés qualifient leurs auteurs. En cas de mouche, chaque adversaire en verse la valeur au premier.</p><p><b>À deux</b>, videz d’abord la mouche par une prolongation si nécessaire. Partagez ensuite la victoire ou jouez un duel. Le premier mot validé gagne.</p>
 <p>Dans ces épreuves, si le premier mot est refusé, on refait le tirage. Les cartes ne disparaissent plus.</p>
 <p>En partie courte, après cinq manches consécutives sans élimination, le plus petit score sort. Le hasard départage les égalités.</p>
 <p><b>Un doute ?</b> Avec l’accord de tous, activez le micro avant de jouer. « Réécoute » permet de revenir sur les six dernières secondes. Quitter efface les prises. Vous pouvez jouer sans micro.</p>`]]
@@ -380,75 +445,49 @@ function tryWord(i){quiet();fx(i===2?'first':'refuse');
  })
  $('answer').innerHTML='<div class="sample pop">'+['Chat · Une seule syllabe ✗','Ca-nard · Le R est interdit ✗','La-pin ✓ · +3 points'][i]+'</div>'
 }
-let flyOn=false,elim=false,limit=12,threshold=0,practiceIndex=0,practiceBag=[]
+let flyOn=true,elim=false,limit=12,threshold=0,practiceIndex=0,practiceBag=[]
 function road(t){
  const style=t.length<=15?'river':t.length<=36?'town':'motor'
  return '<div class="road '+style+'">'+'<span>'+escapeText(t)+'</span>'+(style==='motor'?'<span aria-hidden="true">↑</span>':'')+'</div>'
 }
 function board(){
  const data=['Un animal','Un animal qui vit dans la mer','Ce qu’un extraterrestre pourrait trouver étrange chez nous'].map(t=>catalogue.find(r=>r[1]===t))
- return `<div class="sheet"><nav><div class="brand">TITU<i>X</i></div><small>V23 · PLANCHE GRAPHIQUE</small></nav>
+ return `<div class="sheet"><nav><div class="brand">TITU<i>X</i></div><small>V23.5 · PLANCHE GRAPHIQUE</small></nav>
  <h2>Les panneaux de thème</h2>
  ${data.map(([d,t],i)=>'<div class="spec"><div><b>'+['Cours d’eau','Agglomération','Autoroute'][i]+'</b><br><small>NIVEAU '+d+' / 5</small></div>'+road(t)+'</div>').join('')}
  <h2>Les contraintes</h2><div class="samples">${sign('R',100,true)+sign('-R',100,true)+[2,3,4].map(syll).join('')}</div>
  <p class="center">Carré bleu · lettre obligatoire &nbsp; / &nbsp; Disque rouge · lettre interdite<br>Triangle · nombre minimum de syllabes à prononcer</p>
  <h2>Les cartes spéciales</h2><div class="samples">${sign('DUO',105)+sign('MIME',105)+sign('1 CONTRE TOUS',105)}</div>
- <p class="center">DUO et MIME sont jouables. « 1 contre tous » est une carte prévue, non activée dans cette version.</p>
+<p class="center">1 contre tous · Le solitaire a cinq secondes d’avance à l’oral.</p>
  <h2>Une manche en images</h2><div class="sample center">${road('Un animal')}<div class="hand">${sign('A',70,true)+sign('-R',70,true)+syll(2)}</div><b>LA · PIN</b> &nbsp; ✓ &nbsp; +3 points à ×1</div></div>`
 }
 function gallery(){stage='gallery';show('<nav>'+btn('‹ Accueil','welcome()')+btn('Voir les règles','rules()')+'</nav>'+board()+go('Retour à l’accueil','welcome()'))}
 let reelCounts=[]
-let audience='family';try{audience=localStorage.getItem('titux-v23-audience')==='friends'?'friends':'family'}catch{}
-function setAudience(v){audience=v==='friends'?'friends':'family';practiceBag=[];reelCounts=[];try{localStorage.setItem('titux-v23-audience',audience)}catch{}}
-function audiencePicker(){return `<label class="audiencePicker">Ambiance <select aria-label="Ambiance" onchange="setAudience(this.value)"><option value="family" ${audience==='family'?'selected':''}>Famille</option><option value="friends" ${audience==='friends'?'selected':''}>Entre amis</option></select></label>`}
-const friendsOnly=new Set(['Un animal que l’on ne voudrait pas avoir dans son slip','Une bonne ou mauvaise raison de simuler une migraine','Une bonne ou mauvaise idée de cadeau pour sa belle-mère','Une posture embarrassante'])
-const familyExamples={'Ce que l’on peut collectionner':'timbres, capsules, figurines','En rapport avec l’amour':'tendresse, cœur, sentiment, affection','Ce qui peut gâcher un mariage':'pluie, dispute, panne','Quelque chose que l’on fait en cachette':'grignoter, espionner, chuchoter','Quelque chose que l’on ne peut pas acheter':'temps, vie, amour, amitié'}
-function catalogueFor(){return audience==='friends'?catalogue:catalogue.filter(r=>!friendsOnly.has(r[1])).map(r=>[r[0],r[1],familyExamples[r[1]]||r[2]])}
-const memoryHistory=new Map();
-function historyLoad(kind){const key=audience+'-'+kind;if(memoryHistory.has(key))return [...memoryHistory.get(key)];try{const a=JSON.parse(localStorage.getItem('titux-v23-'+key)||'[]');return Array.isArray(a)?a:[]}catch{return []}}
-function historySave(kind,a){const key=audience+'-'+kind;memoryHistory.set(key,[...a]);try{localStorage.setItem('titux-v23-'+key,JSON.stringify(a))}catch{}}
-function clearDrawHistory(){if(confirm('Réinitialiser l’historique des tirages pour cette ambiance ?')){for(const k of ['themes','hands','practiceThemes','practiceHands'])historySave(k,[]);practiceBag=[];if($('historyNote'))$('historyNote').textContent='Historique réinitialisé.'}}
-function selectTheme(pool,kind){let past=historyLoad(kind),fresh=pool.filter(x=>!past.includes(x[1]));if(!fresh.length){past=past.filter(t=>!pool.some(x=>x[1]===t));fresh=pool}let selected=pick(fresh);historySave(kind,[...past,selected[1]]);return selected}
-function normalizeWord(w){return w.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().replace(/Œ/g,'OE').replace(/Æ/g,'AE')}
-// Syllables are offered only for examples with a manually verified minimum, never guessed from spelling.
-const syllableProof={PARASOL:3,OREILLER:2,ASSIETTE:2,RIVIERE:2,ABEILLE:2,PERCEUSE:2,TONNEAU:2,VOITURE:2,FROMAGE:2,CANARD:2,BOULANGER:3,TRACTEUR:2,COUTEAU:2,BRIQUET:2,FIGURINES:3,CAPSULES:2,CHAUSSON:2,MONSTRE:1,VALISE:2,CAMPING:2,TRAMWAY:2,BOUTEILLE:2,SERVIETTE:2,ETIQUETTE:3,ARAIGNEE:2,FANTOME:2,VOLCAN:2,CAMION:2,VIRAGE:2,MEDECIN:2,TENNIS:2,DESSIN:2,SENTIMENT:3,AFFECTION:3,ECHARPE:2,CEINTURE:2,VACANCES:2,TATOUAGE:2,MESSAGE:2,LAVABO:3,ACTEUR:2,CASCADE:2,CAMERA:3,PORTEFEUILLE:2,MOUCHOIR:2,CHATEAU:2,HEROS:1,GRIGNOTER:3,ESPIONNER:3,REFLECHIR:3,LUNETTES:2,CURIEUX:2,PINOCCHIO:3,CENDRILLON:3,EMBOUTEILLAGE:4,RONFLEMENT:2,APPLAUDIR:3,DAUPHIN:2,BALEINE:2,REQUIN:2,POMPIER:2,PILOTE:2,POLICIER:3,TAMBOUR:2,ASPIRATEUR:4,EPONGE:2,TOURNEVIS:2,MARTEAU:2,FOOTBALL:2,SPATULE:2,TRICOTER:3,TELEPHONER:4,GRIMACER:3,GRELOTTER:3};
-Object.assign(syllableProof,{HERISSON:3,GRENOUILLE:2,KANGOUROU:3,SAUTERELLE:2,TROMPETTE:2,TROMBONE:2,ELECTRICIEN:4,TROTTINETTE:3,CANOE:3,FOURCHETTE:2,RATEAU:2,PARAPLUIE:3,TONDEUSE:2,AVIRON:3,DEMISSION:3,INCAPABLE:3,DEODORANT:4,DENTIER:2,AMITIE:3,TENDRESSE:2,COEUR:1,CHUCHOTER:3});
-function fits(w,hand){let x=normalizeWord(w);return hand.every(([c,v])=>c==='wild'?(syllableProof[x]||0)>=parseInt(v):c==='red'?!x.includes(v):x.includes(v))}
-function validatedHand(examples,n,kind,allowWild=true){
- const words=examples.split(',').map(x=>x.trim()).filter(Boolean),abc=[...'AEIOLNRSTUBDFCMPVGHJKQWXYZ'];let recent=historyLoad(kind).slice(-100),best=null,rank=-Infinity;
- const wildWanted=allowWild&&n>=2&&Math.random()<.30;
- for(let attempt=0;attempt<110;attempt++){
-  const sample=pick(words),x=normalizeWord(sample),yes=shuffle(abc.filter(l=>x.includes(l))),no=shuffle(abc.filter(l=>!x.includes(l)));if(!yes.length)continue;
-  const hand=[['',yes.pop(),'AVEC']];while(hand.length<n){if(hand.length===2&&yes.length)hand.push(['',yes.pop(),'AVEC']);else if(no.length)hand.push(['red',no.pop(),'SANS']);else if(yes.length)hand.push(['',yes.pop(),'AVEC']);else break}if(hand.length!==n)continue;
-  if(wildWanted){const max=Math.min(n,syllableProof[x]||0);if(max>=2)hand[n-1]=['wild',String(2+Math.floor(Math.random()*(max-1)))+'+','SYLLABES'];}
-  const valid=words.filter(w=>fits(w,hand));if(!valid.length)continue;
-  const signature=hand.map(c=>c[0]+':'+c[1]).sort().join('|');const distinct=!recent.includes(signature);
-  const similarity=recent.slice(-5).reduce((max,r)=>Math.max(max, r.split('|').filter(x=>signature.split('|').includes(x)).length),0);
-  const score=(distinct?100:0)+valid.length*20+(wildWanted&&hand.some(c=>c[0]==='wild')?15:0)-similarity*4;
-  if(score>rank){rank=score;best={hand,valid,signature};}
- }
- if(!best)throw Error('Aucun tirage vérifié pour ce thème');
- historySave(kind,[...recent,best.signature].slice(-100));return best;
-}
-let carRounds=[],practiceCarRounds=[],gameCarShown=false,gameCarDue=false;
-function planCar(){return shuffle(Array.from({length:12},(_,i)=>i+1)).slice(0,2)}
-function carSelected(index,practiceMode=false){let pos=(index-1)%12+1;if(pos===1){if(practiceMode)practiceCarRounds=planCar();else carRounds=planCar()}return (practiceMode?practiceCarRounds:carRounds).includes(pos)}
-
 function soloBadge(){if($('soloPhoto'))$('soloPhoto').innerHTML=soloPic?'<img alt="Mon portrait" src="'+soloPic+'"> Modifier':'＋ Ma photo'}
+function soloDraw(clean){
+ if(!reelCounts.length)reelCounts=shuffle([2,2,3,3,3,3,4,4,4,4,5,5])
+ const size=reelCounts.pop(),abc=[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ']
+ const yes=shuffle(abc.filter(x=>clean.includes(x))).slice(0,Math.min(Math.floor(size/2)+(size%2&&Math.random()<.5?1:0),size-1))
+ const no=shuffle([...'AEIOURSTLNMPCDBFVG'].filter(x=>!clean.includes(x))).slice(0,size-yes.length)
+ const hand=shuffle([...yes.map(x=>['',x]),...no.map(x=>['red',x])])
+ return {hand,yes:yes.join(' et '),no:no.join(' ni ')}
+}
 function practice(reset=false){
- if(reset){practiceIndex=0;practiceBag=[];practiceCarRounds=[];purge()}
+ if(reset){reelCounts=[];practiceIndex=0;practiceBag=[];purge()}
  quiet();clearTimeout(spin);stopCar();unlock()
  stage='practice'
- const [d,t,words]=selectTheme(catalogueFor().filter(r=>r[0]<4),'practiceThemes');if(!reelCounts.length)reelCounts=shuffle([3,4]);
- const {hand,valid}=validatedHand(words,reelCounts.pop(),'practiceHands',false),answer=pick(valid),index=++practiceIndex,yes=hand.filter(c=>c[0]==='').map(c=>c[1]).join(' et '),no=hand.filter(c=>c[0]==='red').map(c=>c[1]).join(' ni ');const passCar=carSelected(index,true);
- show(`<nav>${btn('‹ Accueil','welcome()')}<small>SOLO · ${index}</small><button id="soloPhoto" onclick="openPhoto(-2)"></button></nav>${passCar?vehicle:''}
+ if(!practiceBag.length)practiceBag=shuffle(catalogue.filter(r=>r[0]<4))
+ const [d,t,words]=practiceBag.pop(),answer=pick(words.split(',')).trim()
+ const clean=answer.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase()
+ const {hand,yes,no}=soloDraw(clean),index=++practiceIndex
+ show(`<nav>${btn('‹ Accueil','welcome()')}<small>SOLO · ${index}</small><button id="soloPhoto" onclick="openPhoto(-2)"></button></nav>${vehicle}
  <div class="center box practiceBoard"><small id="practiceLevel">TIRAGE</small><div id="practiceTheme"><h2>Tirage…</h2></div><div class="hand" id="practiceHand"></div>
  <div id="practiceWait" role="status">Les rouleaux tournent…</div>
  <div id="practiceControls" hidden><h2>Quel mot convient ?</h2><p>Avec ${yes}, sans ${no}.</p>
  ${btn('Voir un exemple','practiceReveal(this)')}
  <div id="example" class="sample pop" hidden><h2>${escapeText(answer.toUpperCase())}</h2><b>✓ Avec ${yes} &nbsp; ✓ Sans ${no}</b><p>D’autres réponses sont possibles.</p></div>
  ${go('Autre tirage →','practice()')}</div><p class="muted">Sans chrono, sans score, sans micro.</p></div>`)
- soloBadge();$('practiceHand').style.setProperty('--n',hand.length);if(passCar)crossing()
+ soloBadge();$('practiceHand').style.setProperty('--n',hand.length);crossing()
  const runRoll=()=>{
  if(stage!=='practice'||practiceIndex!==index)return
  spin=roll26($('practiceHand'),hand,()=>{
@@ -466,49 +505,54 @@ function practiceReveal(button){
 
 const manual=`<article class="book">
 <section>
-<div class="folio">TITUX &nbsp; / &nbsp; LES DOUZE ÉTAPES DE TITUX <span>01 / 02</span></div>
+<div class="folio">TITUX &nbsp; / &nbsp; LE JEU OÙ L’ON CHANGE DE PARTENAIRE <span>01 / 01</span></div>
 <h2>La règle du jeu</h2>
-<p class="intro">Être le premier, mais surtout ne pas être le dernier !</p>
+<p class="intro">Soyez premier… mais surtout pas dernier !</p>
 <h3>Préparer la partie</h3>
-<p>Posez un écran au centre de la table. Choisissez « Jouer à plusieurs » et saisissez de 4 à 12 prénoms différents, séparés par des virgules. Chacun commence avec <b>10 points</b>. La personne qui touche les prénoms joue elle aussi.</p>
-<p>Par défaut, tout le monde joue 12 manches. Vous pouvez en choisir 6 ou 24. Cochez « Chacun pour soi » pour jouer sans équipes. Pour découvrir le jeu en solitaire, choisissez « S’entraîner seul » sur l’accueil. Vous pourrez comparer vos idées à des exemples, sans chronomètre ni score.</p>
-<p>Le jeu démarre <b>sans mouche</b>. Les points perdus au chrono ne sont pas redistribués. <b>Avec mouche</b>, vous jouez avec une cagnotte commune.</p>
-<h3>Lire le tirage</h3>
-<p>Un thème apparaît avec une à quatre cartes. Trouvez <b>un seul mot</b> qui respecte le thème et toutes les cartes. Le carré bleu impose une lettre, où qu’elle se trouve dans le mot. Le disque rouge interdit une lettre. Le triangle indique le nombre minimum de syllabes à prononcer.</p>
-<aside><b>Un animal · Avec A · Sans R · Au moins deux syllabes</b><br>« Chat » est trop court. « Canard » contient un R. « Lapin » convient, car on entend deux syllabes, « la » et « pin ».</aside>
-<p>Les accents ne changent rien. É compte comme E. Un mot déjà accepté ne peut plus servir pendant la partie, même en prolongation ou en finale. Les joueurs s’en souviennent et décident ensemble si chaque réponse est valable.</p>
-<h3>Jouer chacun pour soi</h3>
-<p>Le chronomètre démarre à l’arrêt des cartes. Vous avez <b>60 secondes</b>. Dites votre mot à voix haute. Laissez les réponses s’enchaîner sans toucher l’écran. Le premier toucher met en pause et affiche les joueurs. « Reprendre » masque les commandes.</p>
-<p>Si le premier mot est accepté, son auteur gagne un point par carte restante et, si vous avez choisi la mouche, récupère la cagnotte du début de manche. Les autres continuent. Dès qu’il ne reste qu’une personne à chercher, touchez l’écran, désignez le premier et le dernier, puis confirmez. Elle perd deux points.</p>
-<aside><b>Trois cartes et une cagnotte vide</b><br>Léa trouve « lapin » et passe à 13 points. Tom et Lou trouvent « panda » et « chameau » dans n’importe quel ordre. Ils restent à 10. Noé cherche encore et descend à 8. Seuls Léa et Noé sont à sélectionner.</aside>
-<h3>Si le groupe refuse une réponse</h3>
-<p>Son auteur perd un point par carte encore visible et ne joue plus cette manche. Si c’était la première réponse, personne ne prend sa place et la cagnotte éventuelle reste en jeu. Cochez « Refusé » sur la ligne concernée, en gardant « Premier » si nécessaire. Après un retrait, précisez le nombre de cartes au moment du refus.</p>
-</section>
-<section>
-<div class="folio">TITUX &nbsp; / &nbsp; LA RÈGLE DU JEU <span>02 / 02</span></div>
-<h2>Équipes, temps et victoire</h2>
-<h3>En solo ou en équipe… mais jamais dans la même équipe !</h3>
-<p>À chaque manche en équipe, le jeu tire les partenaires au sort pour cette manche seulement. Ils choisissent leurs rôles et gardent leurs scores individuels. En <b>duo oral</b>, donnez un indice sans dire le mot. Pour « lapin », essayez « longues oreilles ».</p>
-<p>En <b>mime</b>, réfléchissez cinq secondes en silence. Au signal, faites deviner le mot par des gestes, sans parler, faire de bruit ni tracer de lettres. Vous disposez alors de 60 secondes.</p>
-<p>En mime, le partenaire qui pense avoir compris annonce « J’ai ! » et touche l’écran puis « J’ai ! ». Au signal « Maintenant ! », les deux prononcent le même mot ensemble. Les mots doivent être identiques et respecter le tirage. La recherche reprend automatiquement. Remplissez la synthèse à la fin de la manche.</p>
-<p>Chaque membre gagne ou perd autant que son partenaire. À effectif impair, une personne joue seule en duo oral. En mime aussi, le mercenaire répond seul à l’oral.</p>
-<h3>Quand le temps s’écoule</h3>
-<p>Si aucun mot n’a été accepté après 60 secondes et qu’il reste plusieurs cartes, touchez « Aucun mot valable ». Une carte disparaît au hasard et vous gagnez 30 secondes. On recommence si nécessaire. Quand il ne reste qu’une carte, le prochain arrêt du chrono est définitif.</p>
-<p>Au chrono, vérifiez le premier et les cases « Sans mot » avant de confirmer. Si tout le monde a trouvé, sélectionnez le premier et décochez toutes les cases « Sans mot ». Si personne ne trouve, laissez toutes les cases « Sans mot » cochées. Chacun perd <b>un point</b>. La pénalité du dernier ne s’ajoute pas. Ceux qui ont déjà été sanctionnés pour un refus ne paient pas une seconde fois.</p>
-<aside><b>À quatre, sans refus ni cagnotte initiale</b><br>Si personne ne trouve, chacun perd un point. Si Léa seule trouve avec trois cartes, elle gagne trois points. Tom, Lou et Noé perdent chacun un point.</aside>
-<h3>Avec mouche uniquement</h3>
-<p>Chaque carte retirée et chaque point perdu faute de réponse au chrono alimentent la mouche de la manche suivante. Le premier gagnant reçoit la mouche du début de sa manche. En équipe, elle se partage à parts entières. Sur cinq points, deux partenaires en reçoivent deux chacun et un reste dans la mouche.</p>
-<h3>Qui gagne ?</h3>
-<p><b>Sans élimination</b>, on continue même avec un score négatif. Avec mouche, prolongez la partie si nécessaire pour vider la cagnotte. Le plus haut score gagne. À égalité en tête, la victoire est partagée.</p>
-<p><b>Avec élimination</b>, on sort au seuil choisi ou en dessous. Chaque sortie double les gains et pertes des manches suivantes. La cagnotte déjà constituée reste intacte. Deux finalistes sont toujours préservés. En partie courte, après cinq manches sans sortie, le plus petit score est éliminé, avec tirage au sort en cas d’égalité.</p>
-<p>À trois, les deux premiers mots validés qualifient leurs auteurs. Le premier récupère la mouche si elle est activée. À deux, videz la cagnotte éventuelle, puis partagez la victoire ou jouez un duel au premier mot validé. Dans ces épreuves, aucun retrait de carte. Un premier mot refusé impose un nouveau tirage.</p>
+<p>De 2 à 12 joueurs, 10 points chacun. Seul, choisissez l’entraînement. Dans chaque série de 12 manches, deux tirages ont 2 cartes, quatre en ont 3, quatre en ont 4 et deux en ont 5. Les thèmes difficiles sont réservés aux tirages de 2 cartes.</p>
+<h3>Les contraintes</h3><p>Bleu obligatoire, rouge interdit. Le triangle indique le minimum de syllabes. Les accents ne comptent pas. Ne réutilisez pas un mot accepté.</p>
+<h3>La manche</h3><p>Vous avez 60 secondes, ou 30 en MIME après les 5 bips. Touchez l’écran pour faire une pause. Indiquez le premier et le dernier, ou les personnes sans mot au chrono. Sans réponse valide, retirez une carte pour relancer le chrono. Le premier retrait donne 20 secondes, puis chaque retrait suivant donne 10 secondes. À une carte, le dernier décompte clôt la manche. Changez le tirage si les contraintes semblent impossibles.</p>
+<h3>Les équipes</h3>${lesson[3][1]}
+<h3>Les points</h3>${lesson[4][1]}
+<h3>La victoire</h3>${lesson[5][1]}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p><b>En cas de doute</b>, utilisez « Réécoute » si le micro a été activé avec l’accord de tous. Les prises restent sur l’appareil le temps de la partie. Les joueurs ont le dernier mot.</p>
 </section></article>
 `
 function readBook(){popup('Règle complète',btn('‹ Retour à l’étape 6','rules(5)')+manual+go('Retour à l’étape 6','rules(5)'))}
 function detailFor(i){
  const t=lesson[[1,2,3,4,4,5][i]][1]
- return flyOn?t:t.replace(' et une mouche vide','').replace(' pour la mouche','').replace(' et la prochaine mouche reçoit 1 point','').replace(/<p><b>La mouche[^]*?<\/p>/,'').replace(' La mouche déjà constituée conserve sa valeur.','').replace(' Le premier récupère la mouche.','').replace('videz d’abord la mouche par une prolongation si nécessaire. Partagez','partagez')
+ return flyOn?t:t.replace(' et une mouche vide','').replace(' pour la mouche','').replace(' et la prochaine mouche reçoit 1 point','').replace(/<p><b>La mouche[^]*?<\/p>/,'').replace(' La mouche déjà constituée conserve sa valeur.','').replace(' En cas de mouche, chaque adversaire en verse la valeur au premier.','').replace('videz d’abord la mouche par une prolongation si nécessaire. Partagez','partagez')
 }
 function rules(i=0){
  const cards=sign('A',76,true)+sign('-R',76,true)+syll(2)
@@ -517,126 +561,212 @@ function rules(i=0){
  ['Qui faut-il toucher ?',`<div class="hand teach">${cards}</div><div class="flow">
 <div>① Léa · Lapin &nbsp; <b>+3</b></div>
 <div class="pair"><span>Tom · Panda<br><b>0</b></span><span>↔</span><span>Lou · Chameau<br><b>0</b></span></div>
-<div>Noé · Dernier &nbsp; <b>−2</b></div></div>
+<div>Noé · Dernier &nbsp; <b>−3</b></div></div>
 <p><b>Tom ou Lou d’abord ? Peu importe !</b><br>Ne touchez ni l’un ni l’autre.</p><p>Quand Noé reste seul, touchez l’écran. Cochez « Premier » pour Léa et « Dernier » pour Noé.</p>`],
- ['En équipe','<div class="hand teach">'+sign('DUO',90)+sign('MIME',90)+'</div><div class="flow"><div>Mime en silence</div><div>Écran → « J’ai ! »</div><div>1 … 2 … 3 … Maintenant !</div><div><b>Lapin ! &nbsp; +3</b> &nbsp; · &nbsp; <b>Lapin ! &nbsp; +3</b></div></div><p>Dites le même mot ensemble. Chacun gagne ou perd autant.</p>'],
- ['Personne ne trouve ?',`<div class="hand teach drop">${cards}</div><div class="flow"><div>À 60 s, touchez « Aucun mot valable ».</div><div><b>+30 secondes</b> pour chercher</div><div>🪰 <b>+1 point dans la mouche</b></div></div><p>La <b>mouche</b> est une cagnotte commune. Le point ajouté sera en jeu à la manche suivante.</p><p>On recommence si nécessaire, jusqu’à la dernière carte.</p>`],
+ ['En équipe','<div class="hand teach">'+sign('DUO',90)+sign('MIME',90)+'</div><div class="flow"><div>Indice oral ou mime en silence</div><div>Mime → « J’ai ! »</div><div>1 … 2 … 3 … Maintenant !</div><div><b>Lapin ! &nbsp; +3</b> &nbsp; · &nbsp; <b>Lapin ! &nbsp; +3</b></div></div><p>Dites le même mot ensemble. Chacun gagne ou perd autant.</p>'],
+ ['Personne ne trouve ?',`<div class="hand teach drop">${cards}</div><div class="flow"><div>À la fin du chrono, touchez « Aucun mot valable ».</div><div><b>20 s, puis 10 s à chaque autre retrait</b> pour chercher</div><div>🪰 <b>+1 point dans la mouche</b></div></div><p>La <b>mouche</b> est une cagnotte commune. Le point ajouté sera en jeu à la manche suivante.</p><p>On recommence si nécessaire, jusqu’à la dernière carte.</p>`],
  ['Quand le temps est écoulé',`<p>À quatre, sans refus et avec une mouche vide au départ.</p><div class="flow tally">
 <div><b>Personne ne trouve</b><p>Tout le monde perd 1 point.</p><div class="four"><span>Léa<br>−1</span><span>Tom<br>−1</span><span>Lou<br>−1</span><span>Noé<br>−1</span></div></div>
 <div><b>Seule Léa trouve avec 3 cartes</b><p>Elle gagne 3 points. Les autres perdent 1 point chacun.</p><div class="four"><span class="plus">Léa<br>+3</span><span>Tom<br>−1</span><span>Lou<br>−1</span><span>Noé<br>−1</span></div></div></div>
 <p>🪰 Chaque point perdu au chrono va dans la mouche.</p><p class="option"><b>Avec élimination seulement</b><br>Chaque sortie double les gains et les pertes des manches suivantes.</p>`],
  ['La victoire','<div class="flow"><div>Départ · 10 points chacun</div><div>Sans élimination · meilleur score</div><div>Avec élimination · deux finalistes</div><div>🪰 0 &nbsp; → &nbsp; <b>Victoire !</b></div></div><p>Une mouche à vider ? La partie continue. En mode élimination, partagez la victoire ou jouez un duel.</p>'+go('Lire la règle complète','readBook()')]]
  if(!flyOn){
- slides[3][1]='<div class="hand teach drop">'+cards+'</div><div class="flow"><div>60 secondes sans réponse valable</div><div>« Aucun mot valable » retire une carte.</div><div><b>30 secondes de plus</b> pour chercher</div></div><p>On recommence si nécessaire. Avec une seule carte, le prochain arrêt du chrono est définitif.</p>'
+ slides[3][1]='<div class="hand teach drop">'+cards+'</div><div class="flow"><div>Chrono terminé sans réponse valable</div><div>« Aucun mot valable » retire une carte.</div><div><b>20 s au premier retrait, puis 10 s par retrait</b> pour chercher</div></div><p>On recommence si nécessaire. Avec une seule carte, le prochain arrêt du chrono est définitif.</p>'
  slides[4][1]=slides[4][1].replace('sans refus et avec une mouche vide au départ','sans refus').replace('<p>🪰 Chaque point perdu au chrono va dans la mouche.</p>','')
  slides[5][1]=slides[5][1].replace('🪰 0 &nbsp; → &nbsp; ','').replace('Une mouche à vider ? La partie continue. ','')
 }
+ slides[4]=['Le partage', '<div class="flow"><div>4 cartes · un premier gagne 4</div><div>Deux perdants versent 2 chacun</div><div>En duo · +2 et +2 contre −4 pour le mercenaire</div></div>']
  popup('Règles en images',`<div class="chapters">${slides.map(([t],j)=>'<button aria-label="'+t+'" class="'+(i===j?'chosen':'')+'" onclick="rules('+j+')">'+(j+1)+'</button>').join('')}</div>
  <div class="center"><h2>${slides[i][0]}</h2>${slides[i][1]}</div>
  <div class="tools">${i?btn('‹ Retour','rules('+(i-1)+')'):''}${btn('↻ Revoir','rules('+i+')')}${i<5?btn('Suite →','rules('+(i+1)+')','chosen'):btn('Compris !','modal.close()','chosen')}</div>
  <details><summary>Précisions pour cette étape</summary>${detailFor(i).replace(/<div class="tools">.*?<\/div><div id="answer".*?<\/div>/,'')}</details>`)
 }
 function setFly(on){
- flyOn=on;document.querySelectorAll('.flyChoice label').forEach(l=>l.classList.toggle('selected',!!l.querySelector('input:checked')))
+ flyOn=on
  $('endFly').hidden=!on
- $('flyInfo').textContent=on?'Les cartes retirées et les points perdus au chrono alimentent la cagnotte. Le premier gagnant la récupère à la manche suivante.':'Conseillé pour débuter. Les pénalités restent les mêmes, sans cagnotte ni prolongation pour la vider.'
+ $('flyInfo').textContent=on?'Les restes du partage et les cartes retirées augmentent la prochaine mise.':'La roue de l’injustice attribue les points restants, en bonus ou en malus.'
 }
 function updateOptions(){
+ $('elim').disabled=$('names').value.split(/[,;\n]/).filter(t=>t.trim()).length<4
+ $('teamOption').hidden=$('elim').disabled;$('teamOption').style.display=$('elim').disabled?'none':'';if($('elim').disabled)$('elim').checked=false
  $('limits').hidden=$('elim').checked
  $('cutoff').hidden=!$('elim').checked
 }
 function familyEnd(){finish22()}
 function syll(n){return sign('SYLLABES',95).replaceAll('3 SYLL. MIN.',n+' SYLL. MIN.').replace(icons.SYLLABES,'<text x="50" y="78" text-anchor="middle" fill="#121d35" font-size="33" font-weight="900">'+n+'+</text>')}
 let soloOnly=false
-function welcome(){soloPic='';if(demo)raw='';demo=false;portraits.clear();groupPic='';flyOn=false;clearInterval(timer);clearInterval(spin);clearTimeout(mimeTimer);lockTop(false);
- stage='welcome';quiet();purge();drive=setTimeout(crossing,90);show(`<div class="hero splash"><div class="hand">${sign('A',83)+sign('-R',88)+sign('T',83)}</div><div class="brand">TITU<i>X</i></div><small>Les douze étapes de Titux</small>${vehicle}<h2>Être le premier, mais surtout<br>ne pas être le dernier !</h2><p class="teamline">En solo ou en équipe… mais jamais dans la même équipe !</p><p>Un seul écran · Hors connexion</p>${audiencePicker()}${go('Jouer à plusieurs · 4 à 12','home()')}${btn('S’entraîner seul','practice(true)')}${btn('★ Démo famille · le podium','demo22()','demo22')}<div class="links">${btn('Règles animées','rules()')+btn('Cartes et thèmes','gallery()')}</div><div class="avTools"><button onclick="micMenu()">Test micro</button><button onclick="openPhoto(-3)">Test photo</button></div><p class="muted">V23 · F. LOYE</p></div>`)
+function welcome(){soloPic='';if(demo)raw='';demo=false;portraits.clear();groupPic='';flyOn=true;clearInterval(timer);clearInterval(spin);clearTimeout(mimeTimer);lockTop(false);
+ stage='welcome';quiet();purge();stopCar();drive=setTimeout(crossing,90);show(`<div class="hero splash"><div class="hand">${sign('A',83)+sign('-R',88)+sign('T',83)}</div><div class="brand">TITU<i>X</i></div><p class="teamline">Le jeu où l’on change de <span class="partnerFlip">part<span id="pivotE">e</span>naire</span>.</p>${vehicle}<h2>Soyez premier…<br>mais surtout pas dernier !</h2><p>Un seul écran · Hors connexion</p>${go('Jouer à plusieurs · 2 à 12','home()')}${btn('S’entraîner seul','practice(true)')}<div class="links">${btn('Règles animées','rules()')+btn('Cartes et thèmes','gallery()')}</div><div class="avTools"><button onclick="micMenu()">Test micro</button><button onclick="openPhoto(-3)">Test photo</button></div><p class="muted">Édition famille · V23.5 · F. LOYE</p></div>`)
+ const e=$('pivotE'),word=e.parentElement
+ word.style.transformOrigin=(e.offsetLeft+e.offsetWidth/2)+'px 50%' 
 }
-let stream=null,clips=[],clip=null,voiceURL='',audioError='',requestID=0,requesting=false,peak=0,technical='',lastSignal=0;
-let testTake=null,testTimer,testUrl='',testOnly=false,pendingTimer,micDevice='',recorder=null,activeTake=null,monitor=null,monitorCtx=null,monitorSource=null,levelTimer=null,micMode='',micStarted=0;
-const MAX_CLIPS=12, MAX_AUDIO_BYTES=24*1024*1024, MAX_ROUND_MS=180000;
+let stream=null,source,processor,clips=[],clip=null,voiceURL='',pending=-1,audioError='',requestID=0,requesting=false,peak=0
+let testTake=null, testTimer, testUrl='',captureKey=0, activeTake=null, recorderMode='',technical='', lastSignal=0, testOnly=false, pendingTimer, routeTimer
 function mediaReason(kind){
- const policy=document.permissionsPolicy||document.featurePolicy;
- if(!window.isSecureContext)return 'Ce mode d’ouverture ne permet pas la capture. Ouvre TITUX depuis une adresse HTTPS dans ton navigateur.';
- try{if(policy?.allowsFeature?.(kind)===false)return 'Capture bloquée dans cet aperçu. Ouvre le jeu directement dans un onglet Chrome ou Firefox.'}catch{}
- if(!navigator.mediaDevices?.getUserMedia)return 'La capture directe est indisponible ici.';
- if(kind==='microphone'&&!window.MediaRecorder)return 'Enregistreur audio non disponible sur ce navigateur.';
- return '';
+ const policy=document.permissionsPolicy||document.featurePolicy
+ if(!window.isSecureContext)return 'Ce mode d’ouverture ne permet pas l’accès direct. Ouvre la version HTTPS dans Chrome.'
+ try{if(policy?.allowsFeature?.(kind)===false)return 'Accès bloqué dans cette page. Ouvre le jeu directement dans Chrome, hors aperçu.'}catch{}
+ if(!navigator.mediaDevices?.getUserMedia)return 'La capture directe est indisponible ici. Essaie la version HTTPS dans Chrome.'
+ return ''
 }
-function mediaStatus(kind){return [location.protocol,window.top===window?'onglet direct':'aperçu intégré',window.isSecureContext?'contexte sécurisé':'contexte non sécurisé',mediaReason(kind)||'capture directe disponible'].join(' · ')}
-function isRecording(){return recorder?.state==='recording'}
+function mediaStatus(kind){
+ const mode=location.protocol==='https:'?'HTTPS':location.protocol==='file:'?'Fichier local':location.protocol
+ return [mode,window.top===window?'onglet direct':'aperçu intégré',window.isSecureContext?'contexte sécurisé':'contexte non sécurisé',mediaReason(kind)||'capture directe disponible'].join(' · ')
+}
 function micUI(){
- labelSound();const tr=stream?.getAudioTracks()[0],on=!!tr,rec=isRecording();
- const status=requesting?'Micro · ouverture':rec?(tr?.muted?'Micro suspendu':lastSignal&&performance.now()-lastSignal<1800?'● REC · voix':'● REC'):on?'Micro prêt':audioError?'Micro · aide':'Micro off';
- if($('mic').firstElementChild?.textContent!==status)$('mic').innerHTML=btn(status,'micMenu()',rec?'mini recording':'mini')+' '+btn('Réécoute','listen()','mini');
- if($('micShortcut'))$('micShortcut').textContent=on?'Vérifier le micro':'Tester le micro';
- if(!$('micState')||!modal.open)return;
- $('micState').textContent=requesting?'En attente du navigateur…':testTake?'Parle pendant cinq secondes…':audioError||(tr?.muted?'Micro suspendu par le système.':on?'Micro prêt pour les manches.':mediaReason('microphone')||'Le micro est éteint.');
- $('micAction').innerHTML=requesting?btn('Annuler','stopMic()'):testTake?btn('Annuler le test','cancelTest()'):(on?btn('Couper le micro','stopMic()'):['welcome','practice','demo','end','gallery'].includes(stage)?'':go('Activer pour la partie','enableMic(false)'))+btn('Tester ma voix · 5 s','enableMic(true)');
- $('micTech').textContent=[mediaStatus('microphone'),technical,tr?.label,micMode,tr?.readyState,tr?.muted?'flux suspendu':'',monitorCtx?.state?('niveau : '+monitorCtx.state):''].filter(Boolean).join(' · ');
- if($('micDevice'))$('micDevice').disabled=requesting||!!testTake||on;
- if(navigator.permissions?.query)navigator.permissions.query({name:'microphone'}).then(p=>{if($('micPerm'))$('micPerm').textContent='Autorisation du navigateur : '+({granted:'accordée',denied:'refusée',prompt:'à demander'}[p.state]||p.state)}).catch(()=>{});
+ labelSound()
+ const tr=stream?.getAudioTracks()[0],on=!!tr,rec=on&&tr.enabled&&activeTake===clip&&!!clip
+ const status=rec?(tr.muted||ctx?.state!=='running'?'Micro interrompu':performance.now()-lastSignal<1600&&lastSignal?'● REC':'Micro · silence'):on?(tr.muted?'Micro suspendu':'Micro prêt'):audioError?'Micro · aide':'Micro off'
+ if($('mic').firstElementChild?.textContent!==status)$('mic').innerHTML=btn(status,'micMenu()',rec?'mini recording':'mini')+' '+btn('Réécoute','listen()','mini')
+ if($('micShortcut'))$('micShortcut').textContent=on?'Vérifier le micro':'Tester le micro'
+ if(!$('micState')||!modal.open)return
+ $('micState').textContent=requesting?'Autorise le micro dans la fenêtre du navigateur.':testTake?'Parle pendant trois secondes…':audioError||(tr?.muted?'Micro suspendu. Coupe-le puis réactive-le.':on?'Micro prêt pour les manches.':mediaReason('microphone')||'Le micro est éteint.')
+ $('micAction').innerHTML=requesting?btn('Annuler la demande','stopMic()'):testTake?btn('Annuler le test','cancelTest()'):
+ (on?btn('Couper le micro','stopMic()'):['welcome','practice','demo','end'].includes(stage)?'':go('Activer pour la partie','enableMic(false)'))+btn('Tester ma voix · 3 s','enableMic(true)')
+ $('micTech').textContent=[mediaStatus('microphone'),technical,tr?.label,recorderMode,tr?.readyState,ctx?.state,clip?.size?clip.size+' échantillons reçus':''].filter(Boolean).join(' · ')
+ if(navigator.permissions?.query)navigator.permissions.query({name:'microphone'}).then(p=>{if($('micPerm'))$('micPerm').textContent='Autorisation du navigateur · '+({granted:'accordée',denied:'refusée',prompt:'à demander'}[p.state]||p.state)}).catch(()=>{})
 }
-async function scanMics(){
- const select=$('micDevice');if(!select)return;
- try{const inputs=(await navigator.mediaDevices.enumerateDevices()).filter(d=>d.kind==='audioinput'&&d.deviceId);if(!select.isConnected)return;
- select.replaceChildren(new Option('Micro par défaut',''),...inputs.map((d,i)=>new Option(d.label||'Micro '+(i+1),d.deviceId)));
- if(micDevice&&!inputs.some(d=>d.deviceId===micDevice))select.append(new Option('Micro sélectionné',''+micDevice));select.value=micDevice;
- }catch{if($('micPerm'))$('micPerm').textContent='Liste de micros inaccessible.'}
+function clearTest(){
+ clearTimeout(testTimer);testTake=null
+ if($('voiceTest')){$('voiceTest').pause();$('voiceTest').removeAttribute('src');$('voiceTest').hidden=true;$('testNote').textContent='';$('testLevel').value=0}
+ if(testUrl)URL.revokeObjectURL(testUrl);testUrl=''
 }
-function monitorStop(){clearInterval(levelTimer);levelTimer=null;try{monitorSource?.disconnect();monitor?.disconnect()}catch{}monitorSource=monitor=null;if(monitorCtx){monitorCtx.close().catch(()=>{});monitorCtx=null}peak=lastSignal=0}
-function monitorStart(){
- monitorStop();if(!stream)return;
- try{monitorCtx=new (window.AudioContext||window.webkitAudioContext)();monitorCtx.resume().catch(()=>{});monitorSource=monitorCtx.createMediaStreamSource(stream);monitor=monitorCtx.createAnalyser();monitor.fftSize=1024;monitorSource.connect(monitor);const a=new Float32Array(monitor.fftSize);
- levelTimer=setInterval(()=>{if(!monitor||!stream)return;try{monitor.getFloatTimeDomainData(a);let m=0;for(const n of a)m=Math.max(m,Math.abs(n));peak=m;if(m>.004)lastSignal=performance.now();if(activeTake)activeTake.peak=Math.max(activeTake.peak||0,m);const pct=Math.min(100,m*350);$('mic')?.style.setProperty('--level',pct+'%');if($('testLevel'))$('testLevel').value=pct;}catch{}},120);
- }catch{technical='Jauge indisponible ; l’enregistreur est indépendant.'}
+function route(take){
+ clearInterval(routeTimer);captureKey++;activeTake=take;peak=lastSignal=0
+ if(!stream)return
+ const track=stream.getAudioTracks()[0]
+ track.enabled=!!take
+ processor?.port?.postMessage(take?captureKey:0)
+ if(take){
+  take.started=performance.now();take.lastBlock=0
+  ctx.resume().catch(()=>{})
+  routeTimer=setInterval(()=>{if($('testLevel')&&testTake)$('testLevel').value=Math.min(100,peak*350);if(!testTake)micUI()},500)
+ }
 }
-function trimClips(){while(clips.length>MAX_CLIPS)clips.shift();let size=clips.reduce((n,c)=>n+(c.bytes||0),0);while(size>MAX_AUDIO_BYTES&&clips.length>1){size-=clips.shift().bytes||0}}
-function stopRecording(){if(!recorder)return;const r=recorder;recorder=null;activeTake=null;clearTimeout(r.limitTimer);if(r.state!=='inactive')try{r.stop()}catch{};micUI()}
-function startRecording(take,onDone){
- if(!stream||!take)return false;stopRecording();
- const remaining=MAX_ROUND_MS-(take.ms||0);if(remaining<=0){audioError='Limite de 3 min de prise atteinte pour cette manche.';micUI();return false}
- const chunks=[];let r;const tr=stream.getAudioTracks()[0];tr.enabled=true;
- try{const preferred=['audio/webm;codecs=opus','audio/ogg;codecs=opus','audio/mp4','audio/webm'];const type=preferred.find(x=>MediaRecorder.isTypeSupported?.(x));try{r=new MediaRecorder(stream,type?{mimeType:type,audioBitsPerSecond:64000}:{audioBitsPerSecond:64000})}catch{r=new MediaRecorder(stream)}
-  const started=performance.now();micStarted=started;activeTake=take;recorder=r;micMode='MediaRecorder · '+(r.mimeType||'format automatique');take.peak=take.peak||0;
-  r.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
-  r.onerror=e=>{audioError='Enregistrement interrompu : '+(e.error?.message||'erreur du navigateur');stopRecording();micUI()};
-  r.onstop=()=>{const elapsed=Math.max(0,performance.now()-started);const blob=new Blob(chunks,{type:r.mimeType||chunks[0]?.type||'audio/webm'});if(!take.discarded&&blob.size){if(blob.size<=MAX_AUDIO_BYTES){take.parts.push({blob,ms:elapsed});take.bytes=(take.bytes||0)+blob.size;take.ms=(take.ms||0)+elapsed;while(take.bytes>MAX_AUDIO_BYTES&&take.parts.length>1)take.bytes-=take.parts.shift().blob.size;trimClips()}}if(onDone)onDone(take,blob);if($('takes')&&modal.open)refreshTakes();micUI()};
-  r.start(500);r.limitTimer=setTimeout(()=>{if(recorder===r){audioError='Limite de 3 min de prise atteinte pour cette manche.';stopRecording()}},remaining);micUI();return true;
- }catch(e){if(recorder===r){recorder=null;activeTake=null}technical=e.name+' · '+e.message;audioError='Le navigateur ouvre le micro mais ne peut pas enregistrer. Essaie une autre source.';micUI();return false}
+function stopMic(){
+ requestID++;requesting=false;clearTimeout(pendingTimer);route(null);clearTest();testOnly=false
+ if(processor){if(processor.port)processor.port.close();else processor.onaudioprocess=null;processor.disconnect();processor=null}
+ source?.disconnect();source=null
+ stream?.getTracks().forEach(t=>{t.onended=t.onmute=t.onunmute=null;t.stop()});stream=null;micUI()
 }
-function clearTest(){clearTimeout(testTimer);if(testTake)testTake.discarded=true;testTake=null;if($('voiceTest')){$('voiceTest').pause();$('voiceTest').removeAttribute('src');$('voiceTest').hidden=true;$('testNote').textContent='';$('testLevel').value=0}if(testUrl)URL.revokeObjectURL(testUrl);testUrl=''}
-function stopMic(){requestID++;requesting=false;clearTimeout(pendingTimer);stopRecording();clearTest();testOnly=false;monitorStop();stream?.getTracks().forEach(t=>{t.onended=t.onmute=t.onunmute=null;t.stop()});stream=null;micUI()}
-function purge(){for(const c of clips)c.discarded=true;if(clip)clip.discarded=true;audioError=technical=micMode='';stopMic();clips=[];clip=null;dropPlayer();micUI()}
-function micMenu(){quiet();popup('Micro et réécoute',`<div class="audioPanel"><p>Avec l’accord de tous, enregistre les réponses pour départager les joueurs. Les prises restent sur l’appareil, au maximum les 12 dernières manches et 24 Mo.</p><div class="soundPanel"><b id="micState" role="status"></b><label>Source audio<select id="micDevice" onchange="micDevice=this.value"><option value="">Micro par défaut</option></select></label><button class="mini" onclick="scanMics()">Actualiser les micros</button><progress id="testLevel" max="100" value="0"></progress><div id="micAction"></div><p id="testNote" role="status"></p><audio id="voiceTest" controls hidden></audio></div><p class="muted">Le test est effacé à la fermeture de cette fenêtre. Tu peux jouer sans micro.</p><details id="micDetails"><summary>Aide et diagnostic</summary><p id="micTech"></p><p id="micPerm"></p><p>Si l’autorisation est accordée mais la voix est absente, vérifie la source ci-dessus, puis l’accès au micro dans les réglages rapides Android. Essaie aussi le dictaphone du téléphone et ferme les applications qui utilisent le micro. Ouvre TITUX directement dans Chrome ou Firefox, pas dans un aperçu de fichier.</p><p>Sur Windows 11 : Paramètres → Confidentialité et sécurité → Microphone, puis choisis le micro d’entrée.</p></details></div>`);micUI();scanMics()}
-function cancelTest(){const release=testOnly;clearTest();stopRecording();if(release)stopMic();else micUI()}
+function purge(){
+ audioError=technical=recorderMode='';stopMic();clips=[];clip=null;pending=-1;dropPlayer();micUI()
+}
+function micMenu(){
+ quiet()
+ popup('Micro et réécoute','<div class="audioPanel"><p>Avec l’accord de tous, enregistre les réponses pour départager les joueurs. Les prises restent sur cet appareil jusqu’à la sortie de la partie.</p><div class="soundPanel"><b id="micState" role="status"></b><progress id="testLevel" max="100" value="0"></progress><div id="micAction"></div><p id="testNote"></p><audio id="voiceTest" controls hidden></audio></div><p class="muted">L’essai est effacé à la fermeture de cette fenêtre. Tu peux jouer sans micro.</p><details id="micDetails"><summary>Aide et diagnostic</summary><p id="micTech"></p><p id="micPerm"></p><p>Sur ton Pixel, vérifie le bouton Accès au micro dans les réglages rapides. Dans Paramètres → Applications → Chrome → Autorisations, vérifie le microphone. Dans Chrome → ⋮ → Paramètres → Paramètres des sites → Microphone, vérifie que le site est autorisé.</p><p>Sur Windows 11, ouvre Paramètres → Confidentialité et sécurité → Microphone. Vérifie aussi le micro choisi dans Chrome.</p></details></div>')
+ micUI()
+}
+function cancelTest(){
+ if(testOnly)stopMic()
+ else {route(null);clearTest();micUI()}
+}
 function beginTest(){
- clearTest();quiet();const c={parts:[],bytes:0,ms:0,peak:0};testTake=c;
- if(!startRecording(c,(take,blob)=>{
-  if(take.discarded||testTake!==take)return;testTake=null;const release=testOnly;testOnly=false;if(release){monitorStop();stream?.getTracks().forEach(t=>{t.onended=t.onmute=t.onunmute=null;t.stop()});stream=null}
-  if(!modal.open||!$('voiceTest'))return;if(blob.size){testUrl=URL.createObjectURL(blob);$('voiceTest').src=testUrl;$('voiceTest').hidden=false}
-  $('testNote').textContent=blob.size?(take.peak>.004?'Signal détecté. Écoute maintenant ta voix.':'Fichier audio reçu. Écoute-le : la jauge n’a pas détecté de voix, ou le niveau n’est pas disponible.'):'Aucun fichier audio reçu. Vérifie la source et les réglages du système.';micUI();scanMics();
- })){testTake=null;if(testOnly)stopMic();return}
- testTimer=setTimeout(()=>{if(testTake===c)stopRecording()},5000);micUI();
+ clearTest();quiet()
+ testTake={blocks:[],size:0,max:0};route(testTake);micUI()
+ testTimer=setTimeout(()=>{
+ const c=testTake;if(!c)return
+ if(testOnly)stopMic();else{route(null);testTake=null}
+ if(!modal.open||!$('voiceTest'))return
+ if(c.size){
+ testUrl=wavURL(c);$('voiceTest').src=testUrl;$('voiceTest').hidden=false
+ }
+ $('testNote').textContent=!c.size?'Aucun son reçu. Vérifie le micro et réessaie.':c.max<.003?'Signal très faible. Vérifie le micro sélectionné et parle plus près.':'Signal reçu. Écoute ta voix avant de jouer.'
+ micUI()
+ },3000)
+}
+function receivePCM(x,key){
+ const target=activeTake
+ if(!stream||!target||captureKey!==key||document.hidden||stream.getAudioTracks()[0].muted)return
+ const step=Math.max(1,Math.round(ctx.sampleRate/16000)),part=new Int16Array(Math.floor(x.length/step))
+ let max=0
+ for(let i=0;i<part.length;i++){
+ let v=0;for(let j=0;j<step;j++)v+=x[i*step+j]
+ v=Math.min(1,Math.max(-1,v/step));max=Math.max(max,Math.abs(v));part[i]=v*32767
+ }
+ target.lastBlock=performance.now();target.blocks.push(part);target.size+=part.length;target.rate=Math.round(ctx.sampleRate/step);target.max=Math.max(target.max||0,max)
+ peak=Math.max(peak*.75,max);if(max>.001)lastSignal=performance.now()
+ $('mic').style.setProperty('--level',Math.min(100,peak*350)+'%')
+}
+let workletReady
+async function audioNode(){
+ if(ctx.audioWorklet&&window.AudioWorkletNode)try{
+ if(!workletReady){
+ const u=URL.createObjectURL(new Blob([`class Recorder extends AudioWorkletProcessor{
+ constructor(){super();this.key=0;this.port.onmessage=e=>{this.key=e.data;this.offset=0;this.samples=new Float32Array(1024)}}
+ process(input){const x=input[0][0];if(this.key&&x){for(const v of x){this.samples[this.offset++]=v;if(this.offset===1024){this.port.postMessage([this.samples,this.key]);this.offset=0}}}return true}
+ }registerProcessor('titux-pcm',Recorder)`],{type:'text/javascript'}))
+ workletReady=ctx.audioWorklet.addModule(u).finally(()=>URL.revokeObjectURL(u))
+ }
+ await workletReady
+ const node=new AudioWorkletNode(ctx,'titux-pcm',{channelCount:1,channelCountMode:'explicit'})
+ node.port.onmessage=e=>receivePCM(...e.data)
+ return node
+ }catch{}
+ const node=ctx.createScriptProcessor(2048,1,1)
+ node.onaudioprocess=e=>{if(processor===node&&activeTake)receivePCM(e.inputBuffer.getChannelData(0),captureKey)}
+ return node
 }
 async function enableMic(test=false){
- if(requesting||testTake)return;if(stream){if(test)beginTest();return}
- clearTest();audioError=technical='';testOnly=test;const reason=mediaReason('microphone');if(reason){audioError=reason;micUI();$('micDetails').open=true;return}
- const token=++requestID;requesting=true;micUI();quiet();const stale=()=>token!==requestID||!modal.open||!$('micAction')||document.hidden;
- pendingTimer=setTimeout(()=>{if(token===requestID&&requesting){audioError='Pas de réponse du navigateur après 30 s.';stopMic()}},30000);
- try{const constraints=micDevice?{deviceId:{exact:micDevice}}:true;const incoming=await navigator.mediaDevices.getUserMedia({audio:constraints,video:false});if(stale()){incoming.getTracks().forEach(t=>t.stop());if(token===requestID)stopMic();return}
-  stream=incoming;const tr=stream.getAudioTracks()[0];if(!tr||tr.readyState!=='live')throw Error('Flux audio absent');tr.onended=()=>{if(stream===incoming){audioError='Micro déconnecté.';stopMic()}};tr.onmute=tr.onunmute=micUI;
-  clearTimeout(pendingTimer);requesting=false;monitorStart();micUI();scanMics();if(test)beginTest();else{testOnly=false;modal.close()}
- }catch(e){if(token!==requestID)return;technical=e.name+' · '+e.message;audioError=({NotAllowedError:'Autorisation refusée ou bloquée par la page ou le système.',NotFoundError:'Aucun micro détecté.',NotReadableError:'Le micro est inaccessible ou occupé.',OverconstrainedError:'Micro choisi indisponible. Sélectionne « Micro par défaut ».'})[e.name]||'Ouverture du micro impossible.';stopMic();if($('micDetails'))$('micDetails').open=true}
+ if(requesting||testTake)return
+ if(stream){if(test)beginTest();return}
+ clearTest();audioError=technical='';testOnly=test
+ const reason=mediaReason('microphone')
+ if(reason){audioError=reason;micUI();$('micDetails').open=true;return}
+ const token=++requestID;requesting=true;micUI();quiet()
+ const stale=()=>token!==requestID||!modal.open||!$('micAction')||document.hidden
+ pendingTimer=setTimeout(()=>{if(token===requestID&&requesting){audioError='Pas de réponse du navigateur. Vérifie les autorisations et réessaie.';stopMic()}},30000)
+ let incoming
+ try{
+ if(!unlock())throw new Error('Audio indisponible')
+ const running=ctx.resume().catch(()=>{})
+ incoming=await navigator.mediaDevices.getUserMedia({audio:true,video:false})
+ if(stale()){incoming.getTracks().forEach(t=>t.stop());if(token===requestID)stopMic();return}
+ stream=incoming;const tr=stream.getAudioTracks()[0];tr.enabled=false
+ tr.onended=()=>{if(stream===incoming){audioError='Micro déconnecté. Tu peux le réactiver.';stopMic()}}
+ await running
+ if(stale()){if(token===requestID)stopMic();return}
+ const node=await audioNode()
+ if(stale()){node.port?.close();node.disconnect();if(token===requestID)stopMic();return}
+ processor=node;recorderMode=node.port?'AudioWorklet':'Audio compatible'
+ if(ctx.state!=='running'||tr.readyState!=='live')throw Error('Flux audio interrompu')
+ source=ctx.createMediaStreamSource(stream);source.connect(node);node.connect(ctx.destination)
+ tr.onmute=tr.onunmute=micUI
+ node.onprocessorerror=()=>{if(processor===node){audioError='Capture interrompue. Réactive le micro.';stopMic()}}
+ clearTimeout(pendingTimer);requesting=false
+ if(test)beginTest();else{micUI();modal.close()}
+ }catch(e){
+ if(token!==requestID)return
+ technical=e.name+' · '+e.message
+ audioError=({NotAllowedError:'Autorisation refusée ou bloquée. Vérifie les réglages ci-dessous.',NotFoundError:'Aucun micro détecté.',NotReadableError:'Le micro ne fournit pas de son. Vérifie son fonctionnement dans une autre application puis ferme-la.'})[e.name]||'Ouverture du micro impossible. Tu peux réessayer.'
+ stopMic();if($('micDetails'))$('micDetails').open=true
+ }
 }
-function capture(on){if(on&&stream&&!document.hidden&&clip){if(activeTake!==clip||!isRecording()){quiet();startRecording(clip)}}else stopRecording();micUI()}
-modal.addEventListener('close',()=>{if(modal.open)return;if(requesting||testOnly)stopMic();else if(testTake)cancelTest();else clearTest();dropPlayer()});
-document.addEventListener('visibilitychange',()=>{if(document.hidden){if(testTake)cancelTest();if(requesting)stopMic();$('voiceTest')?.pause();$('voice')?.pause();stopRecording()}else micUI()});
-function dropPlayer(){const a=$('voice');if(a){a.pause();a.removeAttribute('src');a.load()}if(voiceURL)URL.revokeObjectURL(voiceURL);voiceURL=''}
-function selectClip(value){dropPlayer();const [i,j]=String(value).split(':').map(Number),part=clips[i]?.parts[j];if(!part||!$('voice'))return;voiceURL=URL.createObjectURL(part.blob);$('voice').src=voiceURL;$('voice').dataset.duration=part.ms/1000}
-function refreshTakes(){const select=$('takes');if(!select)return;const current=select.value;let opts=[];clips.forEach((c,i)=>c.parts.forEach((p,j)=>opts.push(new Option('M'+c.r+' · '+c.theme+' · prise '+(j+1)+' · '+Math.ceil(p.ms/1000)+' s',i+':'+j))));opts.reverse();select.replaceChildren(...opts);if(opts.length){if(opts.some(o=>o.value===current))select.value=current;else select.value=opts[0].value;$('voice').hidden=false;$('clipEmpty').hidden=true;if(current!==select.value||!voiceURL)selectClip(select.value)}else{$('voice').hidden=true;$('clipEmpty').hidden=false}}
-function jump(seconds){const a=$('voice');const total=Number.isFinite(a.duration)?a.duration:+a.dataset.duration||0;if(!total)return;try{a.currentTime=Math.max(0,Math.min(total,seconds==='end'?total-6:a.currentTime+seconds));a.play().catch(()=>{})}catch{}}
-function listen(){quiet();popup('Réécoute','<p>Choisis une prise enregistrée pendant une manche. Les pauses séparent les prises.</p><p id="clipEmpty">Aucun son enregistré pour le moment.</p><select id="takes" style="width:100%;max-width:none" onchange="selectClip(this.value)"></select><audio id="voice" controls preload="metadata" style="width:100%;margin-top:16px" hidden></audio><div class="tools">'+btn('− 5 s','jump(-5)')+btn('+ 5 s','jump(5)')+btn('Dernières 6 s','jump(&quot;end&quot;)')+'</div>');refreshTakes();if(audioError){const note=document.createElement('p');note.className='warning';note.textContent=audioError;modal.append(note)}}
-
+function capture(on){if(on&&stream)quiet();route(on&&stream&&!document.hidden?clip:null);micUI()}
+modal.addEventListener('close',()=>{if(modal.open)return;if(requesting||testOnly)stopMic();else if(testTake)cancelTest();else clearTest()})
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if(testTake)cancelTest();if(requesting)stopMic();$('voiceTest')?.pause();$('voice')?.pause()}else micUI()})
+function dropPlayer(){let a=$('voice');if(a){a.pause();a.removeAttribute('src');a.load()}if(voiceURL)URL.revokeObjectURL(voiceURL);voiceURL=''}
+modal.addEventListener('close',()=>{if(modal.open)return;dropPlayer();if(requesting)stopMic()})
+function selectClip(i){
+ dropPlayer()
+ voiceURL=wavURL(clips[i]);$('voice').src=voiceURL
+}
+function wavURL(c){
+ let h=new ArrayBuffer(44),d=new DataView(h),n=c.size*2
+ function tag(k,s){[...s].forEach((ch,j)=>d.setUint8(k+j,ch.charCodeAt(0)))}
+ function u(k,v){d.setUint32(k,v,true)}
+ tag(0,'RIFF');u(4,36+n);tag(8,'WAVEfmt ');u(16,16);d.setUint16(20,1,true);d.setUint16(22,1,true);u(24,c.rate);u(28,2*c.rate);d.setUint16(32,2,true);d.setUint16(34,16,true);tag(36,'data');u(40,n)
+ return URL.createObjectURL(new Blob([h,...c.blocks],{type:'audio/wav'}))
+}
+function jump(seconds){let a=$('voice');if(!Number.isFinite(a.duration))return;a.currentTime=Math.max(0,Math.min(a.duration,seconds==='end'?a.duration-6:a.currentTime+seconds));a.play().catch(()=>{})}
+function listen(){quiet();
+ let opts=clips.map((c,i)=>c.size?'<option value="'+i+'">M'+c.r+' · '+c.theme+' · '+Math.ceil(c.size/c.rate)+' s</option>':'').reverse().join('')
+ popup('Réécoute',opts?'<p>Choisis une prise. Les pauses sont coupées.</p><select style="width:100%;max-width:none" id="takes" onchange="selectClip(+this.value)">'+opts+'</select><audio id="voice" controls preload="auto" style="width:100%;margin-top:16px"></audio><div class="tools">'+btn('− 5 s','jump(-5)')+btn('+ 5 s','jump(5)')+btn('Dernières 6 s','jump(&quot;end&quot;)')+'</div>':'<p>Aucun son enregistré pour le moment. Active le micro avant la manche.</p>')
+ if(opts)selectClip(+$('takes').value)
+ if(audioError||clip&&stream&&(!clip.size||!clip.max)){
+  const note=document.createElement('p');note.className='warning';note.textContent=audioError||'Pas de signal audible sur cette manche. Vérifie le micro.';modal.append(note)
+ }
+}
 let speaker=null,mimeTimer=0
 function lockTop(lock){document.querySelector('header').inert=lock}
 function think(){
@@ -644,9 +774,9 @@ function think(){
  function step(){
  if(stage!=='think')return
  if(document.hidden||modal.open){mimeTimer=setTimeout(step,250);return}
- if(seconds===0){lockTop(false);if(!stream)fx('go');resume();return}
+ if(seconds===0){lockTop(false);resume();fx('go');return}
  $('play').innerHTML='<b class="thinking">Silence · '+seconds+' s</b>'
- seconds--;mimeTimer=setTimeout(step,1000)
+ fx('count',1+(5-seconds)*.09,.85); seconds--;mimeTimer=setTimeout(step,1000)
  }
  step()
 }
@@ -654,66 +784,123 @@ window.addEventListener('pagehide',()=>{purge();if(studio.open)closePhoto()})
 window.addEventListener('pageshow',e=>{if(e.persisted)home()})
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&stage==='counting')cancelCue();if(document.hidden&&stage==='live')pause()})
 
-function home(edit=false){const keep=edit&&stage==='ready';if(!edit){portraits.clear();groupPic='';demo=false;}quiet();if(!edit)flyOn=false;clearTimeout(mimeTimer);lockTop(false);if(!keep)purge();clearInterval(timer);clearInterval(spin);stage='home';show(`<nav>${btn('‹ Accueil','welcome()','mini')}<small>4 À 12 JOUEURS</small></nav><h1>Qui joue ?</h1>
-<div class="box"><div class="row"><b>Autour de la table</b><span id="nb" class="muted"></span></div><label class="muted" for="names">4 à 12 prénoms, séparés par des virgules</label><textarea placeholder="Lou, Tom, Léa, Noé" rows="2" id="names" oninput="count()">${escapeText(raw)}</textarea><div id="info"></div><p class="muted">Micro facultatif · avec l’accord de tous.</p><button id="micShortcut" onclick="micMenu()">${stream?"Vérifier le micro":"Tester le micro"}</button><p class="muted">Les portraits se choisissent après « Préparer la partie ».</p>
-${audiencePicker()}<label class="choice"><input id="solo" type="checkbox" ${soloOnly?"checked":""}> Chacun pour soi · sans équipes</label><fieldset class="flyChoice"><legend>La mouche · cagnotte commune</legend><div><label><input type="radio" name="fly" value="0" onchange="setFly(false)" ${flyOn?'':'checked'}> Sans mouche</label><label><input type="radio" name="fly" value="1" onchange="setFly(true)" ${flyOn?'checked':''}> Avec mouche</label></div><p id="flyInfo"></p></fieldset><label class="choice"><input type="checkbox" id="elim" onchange="updateOptions()"> Avec élimination</label>
+function home(edit=false){const keep=edit&&stage==='ready';if(!edit){portraits.clear();groupPic='';demo=false;}quiet();if(!edit)flyOn=true;clearTimeout(mimeTimer);lockTop(false);if(!keep)purge();clearInterval(timer);clearInterval(spin);stage='home';show(`<nav>${btn('‹ Accueil','welcome()','mini')}<small>2 À 12 JOUEURS</small></nav><h1>Qui joue ?</h1>
+<div class="box"><div class="row"><b>Autour de la table</b><span id="nb" class="muted"></span></div><label class="muted" for="names">2 à 12 prénoms, séparés par des virgules</label><textarea placeholder="Lou, Tom, Léa, Noé" rows="2" id="names" oninput="count()">${escapeText(raw)}</textarea><div id="info"></div><p class="muted">Micro facultatif · avec l’accord de tous.</p><button id="micShortcut" onclick="micMenu()">${stream?"Vérifier le micro":"Tester le micro"}</button><p class="muted">Les portraits se choisissent après « Préparer la partie ».</p>
+<label class="choice" id="teamOption"><input id="solo" type="checkbox" ${soloOnly?"checked":""}> Chacun pour soi · sans équipes</label><fieldset class="flyChoice"><legend>La mouche · cagnotte commune</legend><div><label><input type="radio" name="fly" value="1" onchange="setFly(true)" ${flyOn?'checked':''}> Avec mouche</label><label><input type="radio" name="fly" value="0" onchange="setFly(false)" ${flyOn?'':'checked'}> Sans mouche</label></div><p id="flyInfo"></p></fieldset><label class="choice"><input type="checkbox" id="elim" onchange="updateOptions()"> Avec élimination (dès 4 joueurs)</label>
 <div id="limits">Durée <select id="limit"><option>6</option><option selected>12</option><option>24</option></select> manches<p class="muted">Tout le monde joue jusqu’au bout. Le meilleur score gagne<span id="endFly"> une fois la mouche vide</span>.</p></div>
 <div id="cutoff" hidden>Sortie à <select id="threshold"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select> point(s) ou moins<p class="muted">Chaque élimination double les prochains gains et pertes. Avec quatre cartes, +4 ou −4 devient +8 ou −8. Deux finalistes restent en jeu.</p>
-<label><input id="fast" type="checkbox"> Partie courte · après 5 manches sans sortie, le plus petit score est éliminé. Tirage au sort en cas d’égalité.</label></div>
-<details><summary>Options de la partie</summary><p><label><input id="turn" type="checkbox" ${rotate?'checked':''}> Retourner les cartes toutes les 4 s</label></p><label><input id="guide" type="checkbox" ${guided?'checked':''}> Bulles explicatives</label></p><button class="mini" onclick="clearDrawHistory()">Réinitialiser l’historique des tirages</button><p id="historyNote" role="status"></p></details>
+<label><input id="fast" type="checkbox"> Partie courte · après 5 manches sans sortie, le plus petit score est éliminé. Tirage au sort en cas d’égalité.</label></div><button class="mini" onclick="resetHistory();this.textContent='Historique effacé'">Effacer l’historique des tirages</button>
+<details><summary>Options de la partie</summary><p><label><input id="turn" type="checkbox" ${rotate?'checked':''}> Retourner les cartes toutes les 4 s</label></p><label><input id="guide" type="checkbox" ${guided?'checked':''}> Bulles explicatives</label></details>
 ${go('Préparer la partie →','start()')}<div class="center muted">10 points chacun · 1 seul écran · Hors ligne</div></div>`);setFly(flyOn);if(edit){$('elim').checked=elim;$('threshold').value=threshold;$('limit').value=limit;$('fast').checked=fast;updateOptions()}count()}
-function count(){let a=$('names').value.split(/[,;\n]/).map(s=>s.trim()).filter(Boolean),n=a.length,valid=n>=4&&n<=12&&new Set(a.map(s=>s.toLowerCase())).size===n&&a.every(s=>s.length<=18);$('nb').textContent=n+' joueurs';$('info').innerHTML=valid?'<small>'+'Prêts à jouer !</small>':'<span class="warning">Entre 4 et 12 prénoms distincts de 18 caractères maximum.</span>';app.querySelector('.cta').disabled=!valid;return valid?a:null}
-function start(){let a=count();if(!a)return;raw=$('names').value;duration=60;soloOnly=$('solo').checked;rotate=$('turn').checked;elim=$('elim').checked;threshold=+$('threshold').value;limit=+$('limit').value;fast=elim&&$('fast').checked;guided=$('guide').checked;P=a.map((n,id)=>({id,plain:n,name:escapeText(n),score:cap,out:0,mate:-1}));units=[];previous=[];duo=false;pot=round=0;mult=1;recap=[];last='';champ=-1;quiet();fx('go');ready()}
-const gameStatus=()=>'<div class="row"><small>MANCHE '+round+(elim?'':round>limit?' · PROLONGATION':' / '+limit)+'</small>'+(flyOn?'<span class="badge">🪰 '+pot+'</span>':'')+'<b>Enjeu ×'+mult+'</b></div>'
-function ranking(delta=false){return [...P].sort((a,b)=>(b.out||99999)-(a.out||99999)||b.score-a.score).map(p=>'<div class="score '+(p.out?'out':'')+'"><span class="player22">'+badge(p)+p.name+'</span><em>'+(p.out?'Sortie M'+p.out:delta?p.label||'':'')+'</em><b class="'+(p.d>0?'pos':'neg')+'">'+(delta&&p.d?(p.d>0?'+':'')+p.d:'')+'</b><strong>'+p.score+'</strong></div>').join('')}
-function ready(){stage='ready';show('<small>'+P.length+' JOUEURS • 10 POINTS</small><h1>À vous de jouer !</h1>'+tip('Laissez chacun répondre. À la fin, touchez l’écran pour afficher les prénoms. En mime, touchez l’écran puis « J’ai ! » pour le décompte.')+go('Lancer la première manche','draw()')+'<button class="mini" id="micShortcut" onclick="micMenu()">'+(stream?'Vérifier le micro':'Tester le micro')+'</button>'+'<div class="box"><small>MÉDAILLONS FACULTATIFS</small><p>Touche un prénom pour ajouter une photo ou garde les initiales.</p>'+roster()+'</div>'+btn('Modifier la table','home(true)'))}
-let mime=false,initial=0,duo=false,units=[],previous=[],removed=0,teamPlan=[]
+function count(){updateOptions();let a=$('names').value.split(/[,;\n]/).map(s=>s.trim()).filter(Boolean),n=a.length,valid=n>=2&&n<=12&&new Set(a.map(s=>s.toLowerCase())).size===n&&a.every(s=>s.length<=18);$('nb').textContent=n+' joueurs';$('info').innerHTML=valid?'<small>'+'Prêts à jouer !</small>':'<span class="warning">Entre 2 et 12 prénoms distincts de 18 caractères maximum.</span>';app.querySelector('.cta').disabled=!valid;return valid?a:null}
+function start(){let a=count();if(!a)return;raw=$('names').value;duration=60;soloOnly=a.length>=4&&$('solo').checked;sizes=[];kinds=[];lastChallenger=challenger=-1;rotate=$('turn').checked;elim=$('elim').checked;threshold=+$('threshold').value;limit=+$('limit').value;fast=elim&&$('fast').checked;guided=$('guide').checked;P=a.map((n,id)=>({id,plain:n,name:escapeText(n),score:cap,out:0,mate:-1}));units=[];previous=[];duo=false;pot=round=0;mult=1;recap=[];last='';champ=-1;quiet();fx('go');ready()}
+const pointsFR=n=>String(n).replace('.',',')
+const flyTag=()=>flyOn&&pot>0?'<span class="flyTag">🪰 Mouche · '+pot+(pot===1?' point':' points')+'</span>':''
+const gameStatus=()=>'<div class="roundInfo"><small>MANCHE '+round+(elim?'':round>limit?' · PROLONGATION':' / '+limit)+'</small><b>Enjeu ×'+mult+'</b>'+flyTag()+'</div>'
+function ranking(delta=false){return [...P].sort((a,b)=>(b.out||99999)-(a.out||99999)||b.score-a.score).map(p=>'<div class="score '+(p.out?'out':'')+'"><span class="player22">'+badge(p)+p.name+'</span><em>'+(p.out?'Sortie M'+p.out:delta?p.label||'':'')+'</em><b class="'+(p.d>0?'pos':'neg')+'">'+(delta&&p.d?(p.d>0?'+':'') +pointsFR(p.d):'')+'</b><strong>'+pointsFR(p.score)+'</strong></div>').join('')}
+function ready(){stage='ready';show('<small>'+P.length+' JOUEURS • 10 POINTS</small><h1>À vous de jouer !</h1>'+tip(P.length<4||soloOnly?'Touchez l’écran pour indiquer le premier et le dernier.':'Laissez chacun répondre. À la fin, touchez l’écran pour afficher les prénoms. En mime, touchez l’écran puis « J’ai ! » pour le décompte.')+go('Lancer la première manche','draw()')+'<button class="mini" id="micShortcut" onclick="micMenu()">'+(stream?'Vérifier le micro':'Tester le micro')+'</button>'+'<div class="box"><small>MÉDAILLONS FACULTATIFS</small><p>Touche un prénom pour ajouter une photo ou garde les initiales.</p>'+roster()+'</div>'+btn('Modifier la table','home(true)'))}
+let mime=false,initial=0,duo=false,units=[],previous=[],removed=0,safe=false
 function seats(){return mode==='normal'?units:active()}
 function pairUp(){
  let a=shuffle(active()),out=[]
  while(a.length){
  let p=a.pop(),i=duo?a.findIndex(q=>!previous.includes([p.id,q.id].sort().join('-'))):-1
  let members=duo&&a.length?[p,a.splice(Math.max(i,0),1)[0]]:[p]
- // Effectif impair : un mercenaire seul, oral ou mime.
- out.push({id:p.id,members,name:members.map(x=>x.name).join(' & '),score:members.map(x=>x.score).join(' / ')})
+
+ out.push({id:p.id,members,name:members.map(x=>x.name).join(' & '),score:members.map(x=>pointsFR(x.score)).join(' / ')})
  }
  return out
 }
 function prepare(){
- ;[initial,duo]=modeDraw()
- mime=duo&&teamPlan[(round-1)%12]===2
+ const kind=nextKind()
+ initial=cardCount()
+ duo=kind==='duo'||kind==='mime'
+ challenger=kind==='vs'?pick(active().filter(p=>p.id!==lastChallenger))?.id??active()[0].id:-1
+ if(challenger>=0)lastChallenger=challenger
+ mime=kind==='mime'
  units=pairUp()
+ if(challenger>=0){
+ stage='pairs';quiet();fx('drum')
+ return show('<div class="center box"><small>MANCHE '+round+' · '+initial+' CARTES</small><div class="hand">'+sign('1 CONTRE TOUS',115)+'</div><h1>'+P[challenger].name+'</h1><p>Tout le monde voit les cartes. Seul ce joueur peut répondre pendant les 5 premières secondes. Ensuite, le premier mot valable décide de la manche.</p><p>Mise du solitaire · '+initial+' cartes × 2'+(mult>1?' × '+mult:'')+(pot?' + '+pot:'')+' = '+(initial*2*mult+pot)+' points. Le groupe se partage la mise.</p></div>'+go('Lancer le défi','launch()'))
+ }
  if(!duo){units.sort((a,b)=>a.id-b.id);return launch()}
  for(let i=0;i<30&&units.some(u=>previous.includes(u.members.map(p=>p.id).sort().join('-')));i++)units=pairUp()
  previous=units.map(u=>u.members.map(p=>p.id).sort().join('-'))
  stage='pairs';quiet();fx('drum',1,.84)
- show('<small>MANCHE '+round+' · '+initial+' CARTE(S)</small><div class="hand">'+sign(mime?'MIME':'DUO',85)+'</div><h2>Les alliances du tour</h2><p>'+(mime?'5 secondes de réflexion, puis mimez sans bruit ni lettre tracée.':'Donnez un indice sans dire le mot. Le joueur isolé répond directement.')+' Choisissez vos rôles. '+(mime?'Touchez l’écran puis « J’ai ! » et dites le même mot ensemble à « Maintenant ! ». Le mercenaire répond seul à l’oral.':'Annoncez votre réponse directement.')+'</p>'+units.map(u=>'<div class="box"><small>'+(u.members.length===1?'MERCENAIRE':u.members.length===3?'TRIO':'DUO')+'</small><h2>'+u.name+'</h2></div>').join('')+go('Lancer le tirage','launch()'))
+ show('<small>MANCHE '+round+' · '+initial+' CARTE(S)</small><div class="hand">'+sign(mime?'MIME':'DUO',85)+'</div><h2>Les alliances du tour</h2><p>'+(mime?'5 secondes de réflexion, puis mimez sans bruit ni lettre tracée.':'Donnez un indice sans dire le mot.')+' Les partenaires se partagent les gains ou les pertes à parts égales. Le mercenaire joue seul et prend la part entière. Choisissez vos rôles. En mime, touchez l’écran puis « J’ai ! » et dites le même mot ensemble à « Maintenant ! ».</p>'+units.map(u=>'<div class="box"><small>'+(u.members.length===1?'MERCENAIRE':u.members.length===3?'TRIO':'DUO')+'</small><h2>'+u.name+'</h2></div>').join('')+go('Lancer le tirage','launch()'))
 }
+function nextBonus(){return removed===0?20:10}
 function expire(){
  if(mode!=='normal'||cards.length<=1)return
  clearInterval(timer);stage='remove';capture(false);quiet();fx('remove');bad=false
  let i=Math.floor(Math.random()*cards.length),el=$('hand').children[i],card=cards.splice(i,1)[0]
- removed++;duration=30;left=30000
+ duration=nextBonus();removed++;left=duration*1000;alertSecond=-1
  $('deal').classList.remove('flip')
- $('play').innerHTML='<div class="box center"><small>+ 30 SECONDES</small><h2>Carte retirée • '+card[1]+'</h2>'+(flyOn?'+1 pour la prochaine mouche':'Continuez avec les cartes restantes.')+'</div>'
+ $('play').innerHTML='<div class="box center"><small>+ '+duration+' SECONDES</small><h2>Carte retirée • '+card[1]+'</h2>'+(flyOn?'+1 pour la prochaine mouche':'Continuez avec les cartes restantes.')+'</div>'
  el.style.transition='transform .55s,opacity .55s';el.style.transform='translateY(-42px) rotate(25deg) scale(.3)';el.style.opacity=0
- setTimeout(()=>{if(stage!=='remove')return;el.remove();$('reserve').textContent=flyOn?'+'+removed+' pour la prochaine mouche · 30 s':'30 s';resume();if(modal.open||document.hidden)pause()},1030)
+ setTimeout(()=>{if(stage!=='remove')return;el.remove();$('reserve').textContent=(flyOn?'+'+removed+' pour la prochaine mouche · ':'')+duration+' s';resume();if(modal.open||document.hidden)pause()},1030)
 }
 const catalogue=[[1, "À la maison", "lit, rideau, table"], [1, "À manger", "pain, poire, riz"], [1, "Ce que l’on trouve à la plage ou la montagne", "sable, parasol, crabe"], [1, "Ce que l’on trouve au froid", "beurre, œuf, yaourt"], [1, "Ce que l’on trouve dans une chambre ou dans le salon", "lit, lampe, oreiller"], [1, "Dans la cuisine", "four, évier, assiette"], [1, "Dans la nature", "arbre, rivière, roche"], [1, "Quelque chose de vivant", "chêne, abeille, chat"], [1, "Quelque chose que l’on peut casser", "verre, assiette, cœur"], [1, "Quelque chose qui fait du bruit", "klaxon, bébé, perceuse"], [1, "Quelque chose qui roule", "ballon, voiture, tonneau"], [1, "Quelque chose qui se mange avec les doigts", "frites, pizza, raisin"], [1, "Quelque chose qui sent mauvais", "chaussette, égout, fromage"], [1, "Un aliment ou une boisson", "lait, fraise, café"], [1, "Un animal", "chat, lion, canard"], [1, "Un objet", "stylo, lampe, clé"], [1, "Un verbe", "courir, lire, dormir"], [2, "À l’école", "craie, tableau, cahier"], [2, "À la campagne", "ferme, pré, tracteur"], [2, "Ce que l’on emporte sur une île déserte", "couteau, livre, briquet"], [2, "Ce que l’on peut collectionner", "timbres, capsules, conquêtes"], [2, "Ce que l’on peut trouver sous un lit", "poussière, chausson, monstre"], [2, "Dans le jardin", "rose, pelle, gazon"], [2, "Dans un magasin", "caisse, rayon, panier"], [2, "En vacances", "plage, camping, valise"], [2, "En ville", "rue, tramway, mairie"], [2, "Quelque chose que l’on ne peut pas acheter", "temps,mort, vie, amour"], [2, "Quelque chose que l’on peut gonfler", "ballon, pneu, ego"], [2, "Quelque chose que l’on peut ouvrir", "porte, bouteille, débat"], [2, "Quelque chose que l’on peut perdre", "clés, patience, cheveux"], [2, "Quelque chose que l’on peut plier", "papier, genou, serviette"], [2, "Quelque chose qui colle", "miel, chewing-gum, étiquette"], [2, "Quelque chose qui fait peur", "araignée, fantôme, facture"], [2, "Quelque chose qui peut exploser", "ballon, volcan, colère"], [2, "Sur la route", "camion, feu, virage"], [2, "Un métier", "maçon, médecin, boulanger"], [2, "Un pays ou une ville", "France, Dole, Rome"], [2, "Un sport ou un loisir", "tennis, dessin, danse"], [2, "En rapport avec l’amour", "sexe, cœur,sentiment"], [2, "Un vêtement ou accessoire", "veste, écharpe, ceinture"], [3, "Ce que l’on aimerait avoir en double", "salaire, vacances, dessert"], [3, "Ce que l’on peut regretter le lendemain", "tatouage, message, achat"], [3, "Ce que l’on préfère ne pas trouver dans sa soupe", "cheveu, mouche, dent"], [3, "Ce qui peut gâcher un mariage", "pluie, dispute, ex"], [3, "Dans la salle de bains", "savon, lavabo, serviette"], [3, "Dans un atelier", "étau, pince, perceuse"], [3, "Dans un film", "acteur, cascade, caméra"], [3, "Dans un sac", "portefeuille, clé, mouchoir"], [3, "Dans une histoire", "roi, château, héros"], [3, "Quelque chose que l’on fait en cachette", "grignoter, espionner, fumer"], [3, "Quelque chose que l’on peut faire les yeux fermés", "dormir, chanter, rêver"], [3, "Quelque chose que l’on peut faire sous la douche", "chanter, réfléchir, pleurer"], [3, "Sous le soleil", "sable, parasol, lunettes"], [3, "Un mot qui décrit une personne", "calme, drôle, curieux"], [3, "Un personnage de fiction", "Pinocchio, Zorro, Cendrillon"], [3, "Une bonne excuse pour arriver en retard", "panne, réveil, embouteillage"], [3, "Une raison de changer de trottoir", "chien, flaque, voisin"], [3, "Une raison de dormir sur le canapé", "dispute, ronflement, punition"], [4, "Quelque chose que l’on peut faire au ralenti", "tomber, courir, applaudir"], [4, "Quelque chose que l’on peut faire sans les mains", "siffler, danser, courir"], [4, "Un accessoire porté sur la tête", "casque, bonnet, casquette"], [4, "Un animal qui vit dans la mer", "dauphin, baleine, requin"], [4, "Un métier exercé en uniforme", "pompier, pilote, policier"], [4, "Un mouvement du corps à l’infinitif", "sauter, courir, marcher"], [4, "Un objet qui produit un son", "sifflet, cloche, tambour"], [4, "Un objet qui sert à nettoyer", "balai, aspirateur, éponge"], [4, "Un outil tenu à la main", "tournevis, marteau, scie"], [4, "Un sport avec une balle ou un ballon", "football, tennis, rugby"], [4, "Un ustensile pour préparer un repas", "fouet, couteau, spatule"], [4, "Une action avec les mains à l’infinitif", "applaudir, écrire, tricoter"], [4, "Une action en cuisine à l’infinitif", "couper, hacher, cuire"], [4, "Une action interdite dans une bibliothèque", "crier, chanter, téléphoner"], [4, "Une action que l’on fait devant un miroir", "grimacer, se maquiller, se raser"], [4, "Une action que l’on fait lorsqu’on a froid", "trembler, grelotter, souffler"], [4, "Une activité que l’on peut pratiquer assis", "tricoter, conduire, pêcher"], [4, "Une chose à ne pas faire lors d’un premier rendez-vous", "bâiller, fuir, roter"], [4, "Une mauvaise habitude à table", "roter, lécher, aspirer"], [4, "Une posture embarrassante", "accroupi, coincé, suspendu"], [4, "Une réaction face à une araignée", "hurler, sauter, écraser"], [5, "Ce qu’un extraterrestre pourrait trouver étrange chez nous", "cravate, toilettes, mariage"], [5, "Ce qu’un vampire ne voudrait pas recevoir à Noël", "ail, miroir, crucifix"], [5, "Quelque chose de difficile à faire avec des moufles", "coudre, écrire, boutonner"], [5, "Un animal que l’on ne voudrait pas avoir dans son slip", "hérisson, crabe, guêpe"], [5, "Un animal qui pond des œufs", "poule, canard, tortue"], [5, "Un animal qui se déplace en sautant", "grenouille, kangourou, sauterelle"], [5, "Un geste de jardinage à l’infinitif", "planter, semer, arroser"], [5, "Un instrument à vent", "flûte, trompette, trombone"], [5, "Un métier du bâtiment", "maçon, électricien, couvreur"], [5, "Un moyen de transport sans moteur", "vélo, trottinette, canoë"], [5, "Un objet que l’on pourrait détourner pour se coiffer", "fourchette, balai, râteau"], [5, "Un objet totalement inutile sur la Lune", "parapluie, tondeuse, maillot"], [5, "Un sport qui se pratique sur l’eau", "surf, voile, aviron"], [5, "Une chose à ne jamais dire à son patron", "démission, incapable, radin"], [5, "Une bonne ou mauvaise raison de simuler une migraine", "ex, désaccord,fatigue"], [5, "Une bonne ou mauvaise idée de cadeau pour sa belle-mère", "balance, déodorant, dentier"]]
-let level=1
-function dealCards(n){
- const all=catalogueFor();let past=historyLoad('themes'),fresh=all.filter(x=>!past.includes(x[1]));if(!fresh.length){past=[];fresh=all}let pool=fresh.filter(([d])=>n<=2?d>=4:d<4);if(!pool.length){if(n<=2)n=3+Math.floor(Math.random()*2);pool=fresh}const [d,t,examples]=pick(pool);level=d;theme=t;historySave('themes',[...past,t]);initial=n;
- cards=validatedHand(examples,n,'hands').hand;
+let used=[],level=1,sizes=[],kinds=[],challenger=-1,lastChallenger=-1,recent=[],patterns=[],byTheme={}
+try{({recent=[],patterns=[],byTheme={},used=[]}=JSON.parse(localStorage.getItem('titux23')||'{}'))}catch{}
+function resetHistory(){
+ recent=[];patterns=[];byTheme={};used=[]
+ try{localStorage.removeItem('titux23')}catch{}
 }
-function modeDraw(){const i=(round-1)%12;if(i===0||!teamPlan.length)teamPlan=shuffle([0,0,0,0,0,0,1,1,2,2,2,2]);const team=!soloOnly&&teamPlan[i]>0;return [team?cardCount():cardCount(Math.random()*.70),team]}
-function cardCount(x=Math.random()){return x<.40?4:x<.70?3:x<.85?2:1}
-function draw(replace=false){capture(false);losers=[];clearInterval(timer);clearInterval(spin);if(!replace){round++;gameCarShown=false;gameCarDue=carSelected(round);moves=[];mode=active().length>3?'normal':active().length===3?'qualif':pot?'extra':'duel'}else moves=[];if(!replace&&mode==='normal')return prepare();if(mode!=='normal'){duo=mime=false;initial=cardCount(Math.random()*.85)}launch()}
-function launch(){quiet();unlock();clearSheet();duration=60;removed=0;
+function cardCount(){
+ if(!sizes.length)sizes=shuffle([2,2,3,3,3,3,4,4,4,4,5,5])
+ return sizes.pop()
+}
+function nextKind(){
+ if(active().length===2)return "solo"
+ if(!kinds.length)kinds=shuffle(['vs',...Array(5).fill('solo'),...(soloOnly||active().length<4?Array(6).fill('solo'):['mime','mime','mime','mime','duo','duo'])])
+ return kinds.pop()
+}
+function dealCards(n){
+ const pool=catalogue.filter(([d])=>(d>=4)===(n===2))
+ let fresh=pool.filter(x=>!used.includes(x[1]))
+ if(!fresh.length){used=used.filter(t=>!pool.some(x=>x[1]===t));fresh=pool.filter(x=>x[1]!==theme)}
+ ;[level,theme]=pick(fresh);used.push(theme)
+ const wild=n>2&&Math.random()<.30, count=n-Number(wild)
+ let best=Infinity,chosen,key,pattern
+ for(let i=0;i<120;i++){
+  const blue=Math.floor(count/2)+(count%2&&Math.random()<.5?1:0)
+  const yes=shuffle([...'AEIOLNRSTUMPCD']).slice(0,blue)
+  const no=shuffle([...'ABCDEF GHIJLMNOPRSTUV'.replace(' ','')].filter(l=>!yes.includes(l))).slice(0,count-blue)
+  const hand=shuffle([...yes.map(l=>['',l,'AVEC']),...no.map(l=>['red',l,'SANS']),...(wild?[['wild',pick([2,2,3])+'+','SYLLABES']]:[])])
+  const letters=yes.concat(no).sort().join(''),colors=hand.map(a=>a[0][0]||'b').join('')
+  if(recent.includes(letters)||(byTheme[theme]||[]).includes(letters))continue
+  let cost=patterns.at(-1)===colors?10:0
+  for(const prev of recent.slice(-5))if([...letters].filter(l=>prev.includes(l)).length>=Math.max(2,Math.min(prev.length,count)-1))cost++
+  if(cost<best){best=cost;chosen=hand;key=letters;pattern=colors}
+  if(!cost)break
+ }
+ if(!chosen)return dealCards(n)
+ cards=chosen;recent=[...recent,key].slice(-100);patterns=[pattern]
+ byTheme[theme]=[...(byTheme[theme]||[]),key].slice(-8)
+ try{localStorage.setItem('titux23',JSON.stringify({recent,patterns,byTheme,used}))}catch{}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+function draw(replace=false,keep=false){capture(false);losers=[];clearInterval(timer);clearInterval(spin);if(!replace){round++;moves=[];mode=!elim||active().length>3?'normal':active().length===3?'qualif':pot?'extra':'duel'}else if(!keep)moves=[];if(!replace&&mode==='normal')return prepare();if(mode!=='normal'){challenger=-1;duo=mime=false;if(!replace)initial=cardCount()}launch()}
+function launch(){vsChoice=undefined;quiet();unlock();clearSheet();duration=mime?30:60;alertSecond=-1;removed=0;safe=false;
 stage='spin';bad=false;dealCards(initial);
 let titles={normal:'Trouve un mot',qualif:'Qualification à trois',extra:'Prolongation • La mouche',duel:'Duel final'}
-show((mode==='normal'?gameStatus()+'<small>'+(mime?'MIME EN ÉQUIPE':duo?'DUO':'SOLO')+' · <span id="reserve">60 s</span></small>':'<small>'+titles[mode]+(flyOn?' · 🪰 '+pot:'')+'</small>')+'<div id="deal" class="center"><span id="difficulty" class="gold" style="display:block;font-weight:800;font-size:12px;letter-spacing:1.4px"></span><h2 id="theme">Tirage…</h2><div class="hand" id="hand"></div></div><div id="play"></div>')
-screenMode('clean');$('hand').style.setProperty('--n',cards.length);$('hand').classList.toggle('multiCards',cards.length>=3)
-clip={r:round,theme,parts:[],bytes:0,ms:0,peak:0};clips.push(clip);trimClips();spin=roll26($('hand'),cards,()=>{
+show((mode==='normal'?gameStatus()+'<small>'+(mime?'MIME EN ÉQUIPE':duo?'DUO':'SOLO')+' · <span id="reserve">'+duration+' s</span></small>':'<div class="roundInfo"><small>'+titles[mode]+'</small>'+flyTag()+'</div>')+'<div id="deal" class="center"><span id="difficulty" class="gold" style="display:block;font-weight:800;font-size:12px;letter-spacing:1.4px"></span><h2 id="theme">Tirage…</h2><div class="hand" id="hand"></div></div><div id="play"></div>')
+screenMode('clean');$('hand').style.setProperty('--n',cards.length)
+clip={r:round,theme,blocks:[],size:0};clips.push(clip);spin=roll26($('hand'),cards,()=>{
  if(stage!=='spin')return
  $('theme').innerHTML=road(theme);$('difficulty').textContent='NIVEAU '+level+' / 5 · '+['','TRÈS FACILE','FACILE','INTERMÉDIAIRE','DIFFICILE','TRÈS DIFFICILE'][level];left=duration*1000;if(mime)return think();resume();if(modal.open||document.hidden)pause()})}
 let firstId=-1,lastId=-1,refused={},missed=new Set(),secondId=-1,losers=[]
@@ -729,25 +916,33 @@ app.addEventListener('click',e=>{if(stage==='live'&&!e.target.closest('button,se
 app.addEventListener('keydown',e=>{if(stage==='live'&&['Enter',' '].includes(e.key)){e.preventDefault();pause()}})
 function resume(){if(stage!=='spin')quiet();
  stage='live';screenMode('clean');capture(true);deadline=Date.now()+left;clearInterval(timer)
- $('hand').style.setProperty('--n',cards.length);$('hand').classList.toggle('multiCards',cards.length>=3)
+ $('hand').style.setProperty('--n',cards.length)
  $('play').innerHTML='<div class="miniTime"><progress id="meter" max="'+duration*1000+'"></progress><span id="sec"></span></div>'
  timer=setInterval(tick,120);tick()
  if(document.hidden||modal.open)pause()
 }
-function tick(){
+let alertSecond=-1;function tick(){
  if(stage!=='live')return
  left=Math.max(0,deadline-Date.now())
- const audioState=stream?(stream.getAudioTracks()[0]?.muted||!isRecording()?' · Micro !':' · ● REC'):(audioError?' · Micro !':'')
- $('sec').textContent=Math.ceil(left/1000)+' s'+audioState
+ const age=performance.now()-(clip?.lastBlock||clip?.started||0)
+ const audioState=stream?(ctx.state!=='running'||stream.getAudioTracks()[0].muted||age>2400?' · Micro !':lastSignal&&performance.now()-lastSignal<1600?' · ● REC':' · ○'):(audioError?' · Micro !':'')
+ const sec=Math.ceil(left/1000)
+ if(challenger>=0&&duration===60){
+ $('meter').hidden=true;$('sec').style.cssText='white-space:normal;overflow-wrap:anywhere;color:#ffda50';const priority=sec>55
+ $('sec').textContent=(priority?P[challenger].plain+' · '+(sec-55)+' s':'Tous · '+sec+' s')+audioState
+ if(sec===55&&alertSecond!==sec)fx('go')
+ }
+ if(mime&&sec>0&&sec<=5&&sec!==alertSecond)fx('count',1+(5-sec)*.1,.8)
+ alertSecond=sec
+ if(challenger<0||duration!==60) $('sec').textContent=Math.ceil(left/1000)+' s'+audioState
  $('sec').classList.toggle('neg',left<=10000)
  $('meter').value=left
  $('deal').classList.toggle('flip',rotate&&Math.floor((duration*1000-left)/4000)%2===1)
- if(left>0&&left<=10000&&gameCarDue&&!gameCarShown){gameCarShown=true;const el=document.createElement('div');el.className='carPass23';el.innerHTML=vehicle;app.append(el);crossing();setTimeout(()=>{if(el.isConnected){stopCar();el.remove()}},4900)}
  if(!left){openSheet();fx('timeout')}
 }
 function pause(){if(stage!=='live')return;tick();if(stage==='live')openSheet()}
-function openSheet(){
- clearInterval(timer);stage='pause';capture(false);screenMode('scoring');const car=app.querySelector('.carPass23');if(car){stopCar();car.remove()}
+function openSheet(){vsChoice=undefined;
+ clearInterval(timer);stage='pause';capture(false);screenMode('scoring')
  $('deal').classList.remove('flip');window.scrollTo(0,0)
  if(!left&&mode==="normal")missed=new Set(seats().filter(p=>p.id!==firstId&&!refused[p.id]).map(p=>p.id))
  renderSheet()
@@ -780,7 +975,20 @@ function pickRole(id,k){
 }
 function renderSheet(){
  const normal=mode==='normal',time=!left,qual=mode==='qualif',one=firstId>=0
- const valid=normal?(one?(time||lastId>=0):time&&units.every(u=>missed.has(u.id)||refused[u.id])&&cards.length===1):one&&(!qual||secondId>=0&&firstId!==secondId)
+ if(challenger>=0){
+ const priority=duration===60&&left>55000
+ const selected=vsChoice!==undefined
+ const option=(value,label)=>btn(label,'chooseVs('+value+')',vsChoice===value?'chosen':'')
+ $('play').innerHTML='<div class="box center"><small>1 CONTRE TOUS · '+Math.ceil(left/1000)+' s</small><h2>Qui a donné le premier mot valable ?</h2>'+
+ (priority?'<p>Priorité de 5 s à '+P[challenger].name+'. Le groupe pourra répondre après le signal.</p>':'')+
+ option(true,badge(P[challenger])+' '+P[challenger].name)+
+ (priority?'':option(false,'Le groupe'))+
+ (left?'':cards.length>1?btn('Aucun mot · retirer une carte (+'+nextBonus()+' s)','removeOne()'):option(null,'Aucun gagnant'))+
+ (selected?go('Confirmer le résultat','resolveVs(vsChoice)'):'')+
+ (left?btn('Réponse refusée · poursuivre','resume()')+btn('▶ Reprendre','resume()','resume'):'')+
+ (!removed?btn('Changer le tirage','draw(true)'):'')+btn('Quitter','quit()')+'</div>';return
+ }
+ const valid=normal?(one?(time?missed.size>0:lastId>=0):time&&missed.size===units.length&&cards.length===1):one&&(!qual||secondId>=0)
  const found=normal&&seats().some(u=>!refused[u.id]&&!missed.has(u.id))
  let h='<div class="row"><b>'+(time?'Temps écoulé':'Pause · '+Math.ceil(left/1000)+' s')+'</b>'
  if(!time){
@@ -788,10 +996,10 @@ function renderSheet(){
   h+=btn('▶ Reprendre','resume()','resume')
  }
  h+='</div>'
- if(time&&normal&&cards.length>1&&!found)h+=go('Aucun mot valable · retirer une carte (+30 s)','removeOne()')
+ if(time&&normal&&cards.length>1&&(!one||refused[firstId]))h+=go('Aucun mot valable · retirer une carte (+'+nextBonus()+' s)','removeOne()')
  h+='<p class="help">'+(normal?(time?'Cochez le premier, puis décochez « Sans mot » pour les autres qui ont trouvé.':'À la fin, cochez le premier et le dernier. Les autres ont trouvé.'):(qual?'Indiquez les deux premiers qualifiés.':'Sélectionnez le gagnant.'))+'</p>'
  if(normal&&time&&cards.length===1&&!one)h+='<p class="help">Si personne n’a trouvé, confirmez directement.</p>'
- if(normal&&time&&one)h+=btn('Seul le premier a trouvé','onlyFirst()','mini')+btn('Tout le monde a trouvé','missed.clear();renderSheet()','mini')
+ if(normal&&time&&one)h+=btn('Seul le premier a trouvé','onlyFirst()','mini')
  h+='<div class="pad" '+(!normal?'style="grid-template-columns:1.4fr 1fr'+(qual?' 1fr':'')+'"':'')+'>'
  for(const u of seats()){
   const id=u.id,f=firstId===id,end=qual?id===secondId:time?missed.has(id):lastId===id,r=!!refused[id]
@@ -804,7 +1012,7 @@ function renderSheet(){
  if(qual&&one&&secondId<0&&!left)h+=btn('Conserver le premier et relancer','requalify()')
  if(normal){
   if(!time||one)h+='<p class="help">Premier mot refusé ? Cochez « Premier » et « Refusé » sur la même ligne.</p>'
-  if(removed)for(const u of units)if(refused[u.id])h+='<label>'+u.name+' · cartes au refus <select onchange="refused['+u.id+']=+this.value">'+Array.from({length:initial-cards.length+1},(_,j)=>j+cards.length).map(n=>'<option '+(refused[u.id]===n?'selected':'')+'>'+n+'</option>').join('')+'</select></label>'
+
  }
  const can=valid&&!(normal&&time&&cards.length>1&&!found)
  h+='<button class="cta" '+(can?'':'disabled')+' onclick="finishSheet()">Confirmer les résultats</button>'
@@ -815,21 +1023,20 @@ function onlyFirst(){missed=new Set(units.filter(u=>u.id!==firstId&&!refused[u.i
 function resetClock(){left=duration*1000;missed.clear();lastId=-1;resume()}
 function removeOne(){
  if(stage!=='pause'||left||cards.length<=1)return
- if(seats().some(u=>!refused[u.id]&&!missed.has(u.id)))return
+ if(firstId>=0&&!refused[firstId]){firstId=-1}
  lastId=-1;missed.clear();screenMode('clean');expire()
 }
 function requalify(){const id=firstId;draw(true);firstId=id}
 function finishSheet(){
  if(stage!=='pause')return
- if(mode!=='normal'&&(firstId<0||mode==='qualif'&&(secondId<0||secondId===firstId)))return;
  moves=[];const add=id=>moves.push({id,ok:!refused[id],n:refused[id]||cards.length})
  if(firstId>=0)add(firstId)
- if(mode==='qualif'&&secondId>=0&&secondId!==firstId)add(secondId)
+ if(mode==='qualif')add(secondId)
  if(mode==='normal')for(const u of units)if(u.id!==firstId&&(left?u.id!==lastId:!missed.has(u.id)))add(u.id)
  stage='review';settle()
 }
 function cue(){quiet();
- if(stage!=='pause'||!mime||!left)return
+ if(stage!=='pause'||!duo||!left)return
  stage='counting';lockTop(true);screenMode('clean');capture(true)
  let k=0
  function beat(){
@@ -843,41 +1050,176 @@ function cue(){quiet();
 }
 function cancelCue(){clearTimeout(mimeTimer);lockTop(false);resume()}
 function quit(){if(confirm('Quitter cette partie et effacer les scores et les enregistrements ?'))home()}
+let vsResult=null,vsChoice
+function chooseVs(value){
+ if(stage!=='pause'||challenger<0||value===false&&duration===60&&left>55000)return
+ vsChoice=value;renderSheet()
+}
+function resolveVs(result){
+ if(stage!=='pause'||challenger<0||result===undefined||result!==vsChoice)return
+ vsResult=result;stage='review';settle()
+}
+function splitStake(pool,stake,direction){
+ const base=Math.floor(stake/pool.length),rest=stake%pool.length
+ const key=direction>0?'plusDraws':'minusDraws'
+ const weight=u=>u.members.reduce((v,p)=>v+(p[key]||0),0)/u.members.length
+ const picks=flyOn||!rest?[]:shuffle(pool).sort((a,b)=>weight(a)-weight(b)).slice(0,rest)
+ for(const u of picks)for(const p of u.members)p[key]=(p[key]||0)+1
+ return {carry:flyOn?rest:0,amount:u=>base+Number(picks.includes(u)),lottery:picks.length?{pool,picks,direction,base,stake}:null}
+}
+let luckState=null
+function isTeamRound(){return duo}
+function wheelDemo(){
+ clearTimeout(drive);stopCar()
+ const pool=['Lou','Max','Zoé','Tom','Léa','Sam'].map((name,id)=>({name,members:[{plain:name,id}]}))
+ spinLuck({pool,picks:shuffle([...pool]).slice(0,2),direction:-1,base:0,stake:2,preview:true},welcome)
+}
+function spinLuck(data,done){
+ const duo=data.preview?false:isTeamRound()
+
+ const {pool,picks,direction,base,stake}=data
+ const good=direction>0
+ const face=u=>'<span class="luckFaces">'+u.members.map(badge).join('')+'</span><b>'+u.name+'</b>'
+ const delta=u=>(good?'+':'−')+(u.members.length===2?'0,5 chacun':'1')
+ const row=u=>'<div class="luckLine">'+face(u)+'<strong>'+delta(u)+'</strong></div>'
+ quiet();stage='luck'
+ const state=luckState={done,closed:false}
+ show('<section class="box center luck '+(good?'luckPlus':'luckMinus')+'"><small>'+(data.preview?'DÉMO':'MANCHE '+round)+' · '+(good?'BONUS':'MALUS')+'</small><h1>La roue de l’injustice</h1><p>'+stake+' à partager entre '+pool.length+(duo?' équipes':' joueurs')+' · '+base+(duo?' par équipe':' par personne')+'<br>'+picks.length+(picks.length>1?' points restent à attribuer':' point reste à attribuer')+'</p><div id="luckCount"></div><div class="luckWindow"><div id="luckTape"></div></div><div id="luckList" aria-live="polite"></div><div id="luckActions">'+btn('Passer l’animation','revealLuck()','mini')+'</div></section>')
+ state.reveal=()=>{
+  state.closed=true;clearTimeout(state.timer);state.animation?.cancel();quiet()
+  drawWheel(pool.filter(u=>!picks.slice(0,-1).includes(u)),picks.at(-1),0)
+  $('luckCount').textContent=good?'Bonus attribués':'Malus attribués'
+  $('luckList').innerHTML=picks.map(row).join('')
+  $('luckActions').innerHTML=go(data.preview?'Retour à l’accueil':'Voir les scores','finishLuck()')
+  fx(good?'first':'last',1,.65)
+ }
+ let index=0
+ function drawWheel(available,winner,duration){
+  const tape=$('luckTape'),step=360/available.length
+  const colors=['#2757ac','#af2851','#116c77','#673993','#ac4823']
+  tape.replaceChildren()
+  tape.style.background='conic-gradient(from '+(-step/2)+'deg,'+available.map((u,i)=>(i&&i===available.length-1&&i%5===0?colors[2]:colors[i%5])+' '+i*step+'deg '+((i+1)*step-.6)+'deg, #fff '+((i+1)*step-.6)+'deg '+(i+1)*step+'deg').join(',')+')'
+  available.forEach((u,i)=>{
+   const label=document.createElement('span')
+   const names=u.members.map(p=>p.plain)
+   label.textContent=names.length>1?names.map(n=>n.slice(0,3)).join('+'):names[0].length>7?names[0].slice(0,6)+'…':names[0]
+   label.style.transform='translate(-50%,-50%) rotate('+i*step+'deg) rotate(-90deg) translateX(92%)'
+   tape.append(label)
+  })
+  const end='rotate('+(1080-step*available.indexOf(winner))+'deg)'
+  tape.style.transform=end
+  if(duration&&motion&&tape.animate)state.animation=tape.animate([{transform:'rotate(0deg)'},{transform:end}],{duration,easing:'cubic-bezier(.12,.48,.25,1)'})
+ }
+ function roll(){
+  if(stage!=='luck'||state!==luckState||state.closed)return
+  const winner=picks[index],available=pool.filter(u=>!picks.slice(0,index).includes(u))
+  const duration=motion?(index?1600:2400):250
+  $('luckCount').textContent='Tirage '+(index+1)+' / '+picks.length
+  drawWheel(available,winner,duration)
+  if(motion){
+   for(let j=0;j<10;j++)fx('gear',1.18-.035*j,.36,duration/1000*Math.pow(j/10,1.65))
+  }
+  state.timer=setTimeout(()=>{
+   if(stage!=='luck'||state!==luckState||state.closed)return
+   state.animation?.cancel()
+   fx('stop',1,.8);index++
+   $('luckList').innerHTML=picks.slice(0,index).map(row).join('')
+   state.timer=setTimeout(index===picks.length?revealLuck:roll,550)
+  },duration)
+ }
+ roll()
+}
+function revealLuck(){if(stage==='luck'&&luckState&&!luckState.closed)luckState.reveal()}
+function finishLuck(){
+ if(stage!=='luck'||!luckState?.closed)return
+ const done=luckState.done;luckState=null;done()
+}
+
 function settle(){
 if(stage!=='review')return;stage='result';let group=active(),ok=moves.filter(m=>m.ok).map(m=>m.id),rest=waiting(),notes=[],old=pot
 for(let p of P){p.d=0;p.label='';p.base=0}
 if(mode!=='normal'){
-if(!ok.length){stage='pause';renderSheet();return}
+if(!ok.length)return draw(true,true)
 if(mode==='duel'){champ=ok[0];return final()}
-P[ok[0]].score+=pot;pot=0
+if(pot){for(const p of group)p.score+=p.id===ok[0]?pot*(group.length-1):-pot;pot=0}
 if(mode==='qualif')for(let p of rest)p.out=round
-return finals(old?nameOf(ok[0])+' remporte la mouche de '+old+' points.':'Qualification terminée.')
+return finals(old?'Chaque adversaire verse la mouche au premier.':'Qualification terminée.')
 }
-let n=cards.length
-let winner=moves[0]?.ok?moves[0].id:-1
-let winning=units.find(u=>u.id===winner),share=winning?Math.floor(old/winning.members.length):0
-pot=flyOn?old-(winning?winning.members.length*share:0)+removed:0
-if(flyOn&&removed)notes.push('Cartes retirées • +'+removed+' pour la prochaine mouche.')
-if(moves.length&&!winning)notes.push('Premier mot refusé. Aucun gagnant.')
-if(share)notes.push(winning.name+' • mouche +'+share+' par personne.')
-for(let u of units){
- let m=moves.find(m=>m.id===u.id),won=u.id===winner,timeout=!m&&(!left||rest.length>1)
- let base=m?(m.ok?(won?n:0):-m.n):timeout?-1:-2
- for(let p of u.members){
- p.label=m?(m.ok?(won?'Premier':'À l’abri'):'Refus'):timeout?'Temps':'Dernier'
- p.d=base*mult+(won?share:0);p.score+=p.d
- if(flyOn&&timeout)pot+=mult
+function credit(u,amount,label){
+ for(const p of u.members){
+ p.label=label+(duo&&u.members.length===1?' · Mercenaire':'')
+ p.d=amount/u.members.length
  }
 }
+let lottery=null
+if(challenger>=0){
+ const stake=cards.length*2*mult+old
+ const opponents=group.filter(p=>p.id!==challenger).map(p=>({name:p.name,members:[p]}))
+ const signGroup=vsResult?-1:1
+ pot=old
+ if(vsResult!==null){
+  const split=splitStake(opponents,stake,signGroup)
+  pot=split.carry;lottery=split.lottery
+  P[challenger].d=-signGroup*(stake-pot);P[challenger].label='Solitaire ×2'
+  for(const u of opponents)credit(u,signGroup*split.amount(u),'Groupe')
+ }
+ notes.push('1 contre tous · '+P[challenger].name+(vsResult===null?' · Aucun gagnant':vsResult?' gagne':' perd'))
+}else{
+ const winner=moves[0]?.ok&&units.find(u=>u.id===moves[0].id)
+ const debts=units.filter(u=>!moves.some(m=>m.id===u.id&&m.ok))
+ const stake=cards.length*mult+old
+ pot=0
+ if(!winner||!debts.length){
+ notes.push('Aucun transfert sans gagnant et perdant.')
+ pot=flyOn?stake:0
+ }else{
+ const split=splitStake(debts,stake,-1)
+ pot=split.carry;lottery=split.lottery
+ for(const u of debts){
+ const m=moves.find(m=>m.id===u.id)
+ credit(u,-split.amount(u),m?'Refus':left?'Dernier':'Temps')
+ }
+ credit(winner,stake-pot,'Premier')
+ }
+}
+if(flyOn)pot+=removed
+if(pot)notes.push('Mouche · '+pot+' à remettre en jeu.')
+if(group.reduce((sum,p)=>sum+p.d,0)!==0)throw Error('Écart de points')
+if(lottery){
+ for(const u of lottery.picks)for(const p of u.members)p.label+=lottery.direction>0?' · bonus':' · malus'
+ notes.push((lottery.direction>0?'Bonus · ':'Malus · ')+lottery.picks.map(u=>u.name).join(' • '))
+ return spinLuck(lottery,applyResults)
+}
+applyResults()
+function applyResults(){
+stage='result'
+for(const p of group)p.score+=p.d
+notes.push('Gains +'+group.reduce((sum,p)=>sum+Math.max(0,p.d),0)+' · Pertes −'+group.reduce((sum,p)=>sum+Math.max(0,-p.d),0))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 let ranked=shuffle(group).sort((a,b)=>b.score-a.score)
 let lost=elim?ranked.filter(p=>p.score<=threshold):[]
 if(fast&&!lost.length&&round-Math.max(...P.map(p=>p.out))>=5){lost=[ranked.at(-1)];notes.push('Partie courte • Cinq manches sans élimination.')}
-if(group.length-lost.length<2){lost=ranked.slice(2);for(let p of ranked.slice(0,2))if(p.score<=threshold){p.d+=threshold+1-p.score;p.score=threshold+1}notes.push('Les deux meilleurs restent en finale.')}
+if(group.length-lost.length<2){lost=ranked.slice(2);notes.push('Les deux premiers restent en finale.')}
 for(let p of lost){p.out=round;notes.push('Élimination • '+p.name);mult*=2}
-recap.unshift('<b>M'+round+(mime?' · MIME ':duo?' · DUO ':' · SOLO ')+theme+'</b><p>'+group.map(p=>p.name+' '+(p.d>0?'+':'')+p.d).join(' · ')+'</p>')
+recap.unshift('<b>M'+round+(challenger>=0?' · 1 CONTRE TOUS ':mime?' · MIME ':duo?' · DUO ':' · SOLO ')+theme+'</b><p>'+group.map(p=>p.name+' '+(p.d>0?'+':'')+pointsFR(p.d)+(/bonus|malus/.test(p.label)?' ★':'')).join(' · ')+'</p>')
 quiet();fx('drum')
 let count=active().length
-show(gameStatus()+'<h1 class="pop">'+(lost.length?'Élimination !':'Les scores bougent…')+'</h1>'+notes.map(t=>'<p class="gold">'+t+'</p>').join('')+(lost.length&&count>3?'<p>Prochaine manche ×'+mult+'</p>':'')+'<div class="box pop">'+ranking(true)+'</div>'+tip('Les alliances de cette manche sont terminées. Chacun conserve son capital.')+(!elim&&round>=limit?go(pot?'Prolongation · jouer la mouche →':'Voir la victoire →',pot?'draw()':'familyEnd()'):go(count===3?'Qualification à trois →':count===2?pot?'Jouer la mouche →':'Vers la finale →':'Manche suivante →',count===2&&!pot?'finals()':'draw()'))+'<nav>'+btn('Historique','historyView()')+btn('Quitter','quit()','mini')+'</nav>')}
+show(gameStatus()+'<h1 class="pop">'+(lost.length?'Élimination !':'Les scores bougent…')+'</h1>'+notes.map(t=>'<p class="gold">'+t+'</p>').join('')+(lost.length&&count>3?'<p>Prochaine manche ×'+mult+'</p>':'')+'<div class="box pop">'+ranking(true)+'</div>'+(duo?tip('Les alliances de cette manche sont terminées. Chacun conserve son capital.'):'')+(!elim&&round>=limit?go(pot?'Prolongation · jouer la mouche →':'Voir la victoire →',pot?'draw()':'familyEnd()'):go(!elim?"Manche suivante →":count===3?'Qualification à trois →':count===2?pot?'Jouer la mouche →':'Vers la finale →':'Manche suivante →',elim&&count===2&&!pot?'finals()':'draw()'))+'<nav>'+btn('Historique','historyView()')+btn('Quitter','quit()','mini')+'</nav>')}
+}
 function historyView(){popup('Variations par manche',recap.join('')||'Aucune manche classique.')}
 function finals(msg=''){if(pot)return draw();stage='finals';quiet();fx('drum');show('<div class="hero"><small>VICTOIRE À DEUX</small><h1>'+active().map(p=>p.name).join(' & ')+'</h1><p>'+msg+'</p></div>'+tip('Vous avez gagné ensemble. Si vous êtes tous les deux d’accord, départagez-vous sur un dernier mot.')+go('Partager la victoire','final()')+btn('Jouer le duel final','draw()')+'<div class="box">'+ranking()+'</div>')}
 function final(){finish22()}
@@ -1226,7 +1568,7 @@ function finish22(){
  stamp=new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})
  const winners=places.filter(p=>p.rank===1)
  const steps=[2,1,3].map(r=>'<div class="step22">'+places.filter(p=>p.rank===r).map(p=>'<div class="rise22" style="--wait:'+((3-r)*.32)+'s"><div class="coin22"><div class="reverse22">TX</div>'+badge(p)+'</div><b>'+p.name+'</b></div>').join('')+'<strong>'+(places.some(p=>p.rank===r)?r:'–')+'</strong></div>').join('')
- show('<div class="podium22"><canvas id="sky22"></canvas><small>'+(demo?'DÉMO · SCORES FICTIFS':'ARRIVÉE · '+round+' MANCHES')+'</small><h1>'+winners.map(p=>p.name).join(' & ')+'</h1>'+(elim?(champ>=0?'Victoire en duel':'Victoire partagée'):places[0].score+' points')+'<div class="steps22">'+steps+'</div></div>'+go('Créer le souvenir','souvenir(false)')+'<nav>'+btn('Photo de groupe','openPhoto(-1)')+btn('Revoir le podium','finish22()')+'</nav><div class="box">'+places.map(p=>'<div class="score"><span class="player22">'+badge(p)+p.name+'</span><em>'+(p.out?'Sortie M'+p.out:'')+'</em><b>'+p.rank+(p.rank===1?'er':'e')+'</b><strong>'+p.score+'</strong></div>').join('')+'</div>'+(demo?btn('Modifier les portraits','demoRoster()'):btn('Historique','historyView()'))+go('Nouvelle partie','new22()')+btn('Accueil','welcome()'))
+ show('<div class="podium22"><canvas id="sky22"></canvas><small>'+(demo?'DÉMO · SCORES FICTIFS':'ARRIVÉE · '+round+' MANCHES')+'</small><h1>'+winners.map(p=>p.name).join(' & ')+'</h1>'+(elim?(champ>=0?'Victoire en duel':'Victoire partagée'):pointsFR(places[0].score)+' points')+'<div class="steps22">'+steps+'</div></div>'+go('Créer le souvenir','souvenir(false)')+'<nav>'+btn('Photo de groupe','openPhoto(-1)')+btn('Revoir le podium','finish22()')+'</nav><div class="box">'+places.map(p=>'<div class="score"><span class="player22">'+badge(p)+p.name+'</span><em>'+(p.out?'Sortie M'+p.out:'')+'</em><b>'+p.rank+(p.rank===1?'er':'e')+'</b><strong>'+pointsFR(p.score)+'</strong></div>').join('')+'</div>'+(demo?btn('Modifier les portraits','demoRoster()'):btn('Historique','historyView()'))+go('Nouvelle partie','new22()')+btn('Accueil','welcome()'))
  const sky=$('sky22')
  setTimeout(()=>{if(!sky.isConnected)return;fx('win');brass22();if(!matchMedia('(prefers-reduced-motion: reduce)').matches)fire22(sky)},2050)
 }
@@ -1262,10 +1604,10 @@ async function souvenir(group){
  g.save();g.fillStyle=palette[p.id%6];g.strokeStyle=color;g.lineWidth=9;g.beginPath();g.arc(x,y,89,0,Math.PI*2);g.fill();g.stroke();g.clip()
  if(im)g.drawImage(im,x-89,y-89,178,178);else print(Array.from(p.plain)[0].toUpperCase(),x,y+26,77)
  g.restore();g.fillStyle=color;g.beginPath();g.arc(x+65,y+61,32,0,Math.PI*2);g.fill();print(p.rank,x+65,y+72,31,'#112444')
- print(p.plain,x,y+140,36,'white',1080/cols);print(p.score+' pts',x,y+180,28,color)
+ print(p.plain,x,y+140,36,'white',1080/cols);print(pointsFR(p.score)+' pts',x,y+180,28,color)
  }
- print('Être le premier, mais surtout ne pas être le dernier !',600,c.height-80,38,'#ffdc56',1130,'italic bold')
- print('LES DOUZE ÉTAPES DE TITUX    •    F. LOYE',600,c.height-29,23,'#c7ddff')
+ print('Soyez premier… mais surtout pas dernier !',600,c.height-80,38,'#ffdc56',1130,'italic bold')
+ print('LE JEU OÙ L’ON CHANGE DE PARTENAIRE    •    F. LOYE',600,c.height-29,23,'#c7ddff')
  const data=c.toDataURL('image/jpeg',.94)
  popup('Photo souvenir','<img style="width:100%;border-radius:14px" alt="Carte souvenir" src="'+data+'"><a style="display:block;text-align:center;padding:13px;border-radius:14px;text-decoration:none" class="cta" download="TITUX-souvenir.jpg" href="'+data+'">Enregistrer la photo</a><button id="send22" hidden>Partager…</button><p class="muted">Sur mobile, tu peux aussi maintenir le doigt sur la photo.</p>')
  c.toBlob(blob=>{if(!blob||!$('send22')||!navigator.canShare)return;let payload={files:[new File([blob],'TITUX-souvenir.jpg',{type:blob.type})]};if(navigator.canShare(payload)){const b=$('send22');b.hidden=false;b.onclick=async()=>{try{await navigator.share(payload)}catch(e){if(e.name!=='AbortError')b.textContent='Enregistre la photo pour la partager'}}}},'image/jpeg',.94)
