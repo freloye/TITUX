@@ -1,0 +1,8 @@
+TITUX V23 – Famille / Entre amis
+
+Déploiement : extraire index.html à la racine du site HTTPS (par exemple GitHub Pages), en conservant une copie de la version précédente.
+Le fichier est autonome : les bruitages et le photomaton sont intégrés. Aucun serveur audio requis.
+
+Test micro : ouvrir directement la page HTTPS dans Chrome ou Firefox, puis Test micro. Choisir la source, lancer « Tester ma voix · 5 s », parler, puis écouter le résultat. Si le test est concluant, activer le micro depuis la préparation de la partie. Les fichiers sont conservés uniquement en mémoire pendant la partie, sur les douze dernières manches (24 Mo max, durée de prise cumulée limitée à trois minutes par manche). Une pause crée une prise distincte.
+
+La caméra est inchangée depuis V22.3. Les tests de la V23 ont porté sur la logique des tirages, les scores, les cas de blocage et le cycle de l’enregistrement simulé. Le fonctionnement matériel sur Android/Firefox/Chrome n’a pas été vérifié ici.
