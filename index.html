@@ -292,7 +292,7 @@ function sounds(){
  <div id="demo26"></div><p class="gold" style="margin:10px 0" id="auditionMsg" role="status"></p>
  <p class="muted">Touchez un bruitage pour l’écouter et réactiver le son. Les effets se taisent pendant l’enregistrement des réponses et la réécoute. Touchez la piste de la 2CV pour relancer son passage.</p>`)
 }
-document.addEventListener('pointerdown',()=>{if(sound)unlock()},{once:true})
+document.addEventListener('pointerdown',e=>{if(sound&&!e.target.closest?.('#lane'))unlock()},{once:true})
 document.addEventListener('visibilitychange',()=>{if(document.hidden)quiet()})
 modal.addEventListener('close',()=>{if(!modal.open&&$('slider'))quiet()})
 const tip=t=>guided?'<div class="bubble">'+t+'</div>':'',btn=(t,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+t+'</button>',go=(t,fn)=>btn(t,fn,'cta'),active=()=>P.filter(p=>!p.out),waiting=()=>seats().filter(p=>!moves.some(m=>m.id===p.id)),nameOf=i=>seats().find(p=>p.id===i)?.name||P[i].name
@@ -314,7 +314,7 @@ const icons={MIME:'<circle cx="50" cy="61" r="18" fill="none" stroke="black" str
 function sign(k,w,label=false,cls=''){
 let red=k[0]=='-',l=k.slice(-1),special=icons[k],tag=special?k=='SYLLABES'?'3 SYLL. MIN.':k:red?'SANS':'AVEC'
 return '<div class="sign '+cls+'" style="--w:'+w+'px"><svg viewBox="0 0 100 100" role="img" aria-label="'+tag+(special?'':' '+l)+'">'+(special?'<path d="M50 7L97 91H3Z" stroke="white" stroke-width="11" stroke-linejoin="round"/><path d="M50 7L97 91H3Z" fill="white" stroke="#e82032" stroke-width="8" stroke-linejoin="round"/>'+special:(red?'<circle cx="50" cy="50" r="49" fill="#e51b32" stroke="white" stroke-width="2"/>':'<rect x="1" y="1" width="98" height="98" rx="10" fill="#045ade"/><rect x="5" y="5" width="90" height="90" rx="7" stroke="white" stroke-width="2.5" fill="none"/>')+'<path d="'+paths[l]+'" fill="white" fill-rule="evenodd"/>')+(!special&&paths[l]==='M0 0Z'?'<text x="50" y="79" fill="white" font-family="Arial,sans-serif" font-size="82" font-weight="900" text-anchor="middle">'+l+'</text>':'')+'</svg>'+(special||label?'<div class="tag">'+tag+'</div>':'')+'</div>'}
-const vehicle=`<div id="lane" role="button" tabindex="0" aria-label="Faire passer la 2CV TITUX" onclick="crossing(true)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();crossing(true)}">
+const vehicle=`<div id="lane" role="button" tabindex="0" aria-label="Démarrer la 2CV TITUX" onclick="crossing(true)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();crossing(true)}">
 <span class="replayCar">↻ 2CV</span><svg id="deuche" viewBox="0 0 320 158" fill="#ffda38" stroke="#101c3a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
 <defs>
 <linearGradient id="paint" x2="0" y2="1"><stop stop-color="#fff373"/><stop offset=".62" stop-color="#ffd42c"/><stop offset="1" stop-color="#f49a15"/></linearGradient>
@@ -351,7 +351,7 @@ const vehicle=`<div id="lane" role="button" tabindex="0" aria-label="Faire passe
 <path d="M30 114Q60 107 99 114L99 120H30Z" stroke-width="3" fill="#ffbc20"/>
 </svg></div>`
 let motion=!matchMedia('(prefers-reduced-motion: reduce)').matches, frame, drive, carEffect
-let carRun=0,hornEffect
+let carRun=0,hornEffect,carWait
 function horn(){
  if(!decoded.horn){
   const sr=24000,b=ctx.createBuffer(1,Math.floor(sr*.68),sr),a=b.getChannelData(0)
@@ -369,6 +369,7 @@ function horn(){
 }
 function stopCar(){
  carRun++
+ carWait?.();carWait=null
  if(hornEffect){try{hornEffect.stop()}catch{}hornEffect=null}
  cancelAnimationFrame(frame);clearTimeout(drive)
  if(carEffect){try{const t=ctx.currentTime;carEffect.fader.setTargetAtTime(0,t,.015);carEffect.stop(t+.075)}catch{}carEffect=null}
@@ -393,9 +394,23 @@ async function crossing(manual=false){
  }
  if(sound&&volume&&unlock()){
   if(ctx.state==='running')playCar()
-  else{
-   const started=performance.now()
-   ctx.resume().then(()=>{if(performance.now()-started<180)playCar()}).catch(()=>{})
+  else if(stage==='welcome'){
+   parked()
+   button.textContent='▶ Démarrer la 2CV'
+   const audio=ctx
+   const ready=()=>{
+    if(audio.state!=='running'||carWait!==cancel)return
+    cancel()
+    if(id===carRun&&stage==='welcome'&&car.isConnected&&sound&&volume&&!modal.open&&!document.hidden)crossing(true)
+   }
+   const cancel=()=>{
+    audio.removeEventListener('statechange',ready)
+    if(carWait===cancel)carWait=null
+   }
+   carWait=cancel
+   audio.addEventListener('statechange',ready)
+   ready()
+   return
   }
  }
  button.textContent='↻ 2CV'
@@ -452,7 +467,7 @@ function road(t){
 }
 function board(){
  const data=['Un animal','Un animal qui vit dans la mer','Ce qu’un extraterrestre pourrait trouver étrange chez nous'].map(t=>catalogue.find(r=>r[1]===t))
- return `<div class="sheet"><nav><div class="brand">TITU<i>X</i></div><small>V23.5 · PLANCHE GRAPHIQUE</small></nav>
+ return `<div class="sheet"><nav><div class="brand">TITU<i>X</i></div><small>V23.7 · PLANCHE GRAPHIQUE</small></nav>
  <h2>Les panneaux de thème</h2>
  ${data.map(([d,t],i)=>'<div class="spec"><div><b>'+['Cours d’eau','Agglomération','Autoroute'][i]+'</b><br><small>NIVEAU '+d+' / 5</small></div>'+road(t)+'</div>').join('')}
  <h2>Les contraintes</h2><div class="samples">${sign('R',100,true)+sign('-R',100,true)+[2,3,4].map(syll).join('')}</div>
@@ -479,15 +494,15 @@ function practice(reset=false){
  if(!practiceBag.length)practiceBag=shuffle(catalogue.filter(r=>r[0]<4))
  const [d,t,words]=practiceBag.pop(),answer=pick(words.split(',')).trim()
  const clean=answer.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase()
- const {hand,yes,no}=soloDraw(clean),index=++practiceIndex
- show(`<nav>${btn('‹ Accueil','welcome()')}<small>SOLO · ${index}</small><button id="soloPhoto" onclick="openPhoto(-2)"></button></nav>${vehicle}
+ const {hand,yes,no}=soloDraw(clean),index=++practiceIndex,showCar=index%5===0
+ show(`<nav>${btn('‹ Accueil','welcome()')}<small>SOLO · ${index}</small><button id="soloPhoto" onclick="openPhoto(-2)"></button></nav>${showCar?vehicle:''}
  <div class="center box practiceBoard"><small id="practiceLevel">TIRAGE</small><div id="practiceTheme"><h2>Tirage…</h2></div><div class="hand" id="practiceHand"></div>
  <div id="practiceWait" role="status">Les rouleaux tournent…</div>
  <div id="practiceControls" hidden><h2>Quel mot convient ?</h2><p>Avec ${yes}, sans ${no}.</p>
  ${btn('Voir un exemple','practiceReveal(this)')}
  <div id="example" class="sample pop" hidden><h2>${escapeText(answer.toUpperCase())}</h2><b>✓ Avec ${yes} &nbsp; ✓ Sans ${no}</b><p>D’autres réponses sont possibles.</p></div>
  ${go('Autre tirage →','practice()')}</div><p class="muted">Sans chrono, sans score, sans micro.</p></div>`)
- soloBadge();$('practiceHand').style.setProperty('--n',hand.length);crossing()
+ soloBadge();$('practiceHand').style.setProperty('--n',hand.length);if(showCar)crossing()
  const runRoll=()=>{
  if(stage!=='practice'||practiceIndex!==index)return
  spin=roll26($('practiceHand'),hand,()=>{
@@ -596,7 +611,7 @@ function familyEnd(){finish22()}
 function syll(n){return sign('SYLLABES',95).replaceAll('3 SYLL. MIN.',n+' SYLL. MIN.').replace(icons.SYLLABES,'<text x="50" y="78" text-anchor="middle" fill="#121d35" font-size="33" font-weight="900">'+n+'+</text>')}
 let soloOnly=false
 function welcome(){soloPic='';if(demo)raw='';demo=false;portraits.clear();groupPic='';flyOn=true;clearInterval(timer);clearInterval(spin);clearTimeout(mimeTimer);lockTop(false);
- stage='welcome';quiet();purge();stopCar();drive=setTimeout(crossing,90);show(`<div class="hero splash"><div class="hand">${sign('A',83)+sign('-R',88)+sign('T',83)}</div><div class="brand">TITU<i>X</i></div><p class="teamline">Le jeu où l’on change de <span class="partnerFlip">part<span id="pivotE">e</span>naire</span>.</p>${vehicle}<h2>Soyez premier…<br>mais surtout pas dernier !</h2><p>Un seul écran · Hors connexion</p>${go('Jouer à plusieurs · 2 à 12','home()')}${btn('S’entraîner seul','practice(true)')}<div class="links">${btn('Règles animées','rules()')+btn('Cartes et thèmes','gallery()')}</div><div class="avTools"><button onclick="micMenu()">Test micro</button><button onclick="openPhoto(-3)">Test photo</button></div><p class="muted">Édition famille · V23.5 · F. LOYE</p></div>`)
+ stage='welcome';quiet();purge();stopCar();drive=setTimeout(crossing,90);show(`<div class="hero splash"><div class="hand">${sign('A',83)+sign('-R',88)+sign('T',83)}</div><div class="brand">TITU<i>X</i></div><p class="teamline">Le jeu où l’on change de <span class="partnerFlip">part<span id="pivotE">e</span>naire</span>.</p>${vehicle}<h2>Soyez premier…<br>mais surtout pas dernier !</h2><p>Un seul écran · Hors connexion</p>${go('Jouer à plusieurs · 2 à 12','home()')}${btn('S’entraîner seul','practice(true)')}<div class="links">${btn('Règles animées','rules()')+btn('Cartes et thèmes','gallery()')}</div><div class="avTools"><button onclick="micMenu()">Test micro</button><button onclick="openPhoto(-3)">Test photo</button></div><p class="muted">Édition famille · V23.7 · F. LOYE</p></div>`)
  const e=$('pivotE'),word=e.parentElement
  word.style.transformOrigin=(e.offsetLeft+e.offsetWidth/2)+'px 50%' 
 }
